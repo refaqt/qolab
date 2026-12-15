@@ -1,7 +1,7 @@
 # ADR — Proportional burn of `p` against remaining opened cap
 
 - **Date:** 2026-09-08
-- **Status:** Accepted (design). Tax characterisation remains a DVB hypothesis.
+- **Status:** Superseded by [ADR 2026-12-15 √ split](2026-12-15_split-by-square-root-of-remaining-ceiling.md): there is no `p` to burn. Was: Accepted (design).
 - **Amends:** [2026-09-03 vintage pools](2026-09-03_vintage-pools-no-unit-price.md) point 4 (no burn for taking a vintage); the “No burn of `p`” line in the [2026-09-04 option-2 effort-cap sketch](../log/2026-09-04_option-2-effort-cap.md). Does not unpark vintage lots. Does not accept option 1 vs 2.
 - **Does not revive** euro-par burns: [cheap-share](2026-09-04_cheap-share-route-dead-end.md), [`S ← S − €`](../log/2026-09-07_s-burn-euro-par.md).
 

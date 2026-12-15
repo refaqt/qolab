@@ -1,33 +1,33 @@
-# Option 2 — contingent invoiced fee, `p` as weights (live spec)
+# Option 2 — contingent invoiced fee, split by √ of the remaining ceiling (live spec)
 
-**Status: live (next pass).** This is the path the repo is iterating toward: a **contingent success fee** invoiced by the contributor (or their BV, or a project entity), with contribution weights `p` as the split key of a yearly solvency-checked pool. It is a **pre-legal spec**: every tax statement below is a DVB hypothesis, not a ruling. Accepted design pieces have ADRs; the rest is the working sketch consolidated from the logs.
+**Status: live (next pass).** This is the path the repo is iterating toward: a **contingent success fee** invoiced by the contributor (or their BV, or a project entity), with the **square root of each person's remaining ceiling** as the split key of a yearly solvency-checked pool. Effort is counted in **contribution-months** (months × a part-time factor). Since 2026-12-15 there are no weights `p`, no mint curve and no burn ([ADR √ split](../../../docs/decisions/2026-12-15_split-by-square-root-of-remaining-ceiling.md), [ADR contribution-months](../../../docs/decisions/2026-12-15_effort-in-contribution-months.md)). It is one system for every accepted contribution; there is no royalty base ([ADR one system](../../../docs/decisions/2026-12-15_one-time-based-system-no-royalty.md)). Every row obeys the [forbidden-features list](../../README.md#forbidden-features-every-contribution-row) ([ADR](../../../docs/decisions/2026-12-15_forbidden-features-no-market-no-offshore.md)). It is a **pre-legal spec**: every tax statement below is a DVB hypothesis, not a ruling. Accepted design pieces have ADRs; the rest is the working sketch consolidated from the logs.
 
-**Prevention rules applied:** [no euro spot price on `p`](../../../docs/mistakes/2026-09-03_unit-price-on-growing-pool.md); [no day-one lifetime multiple](../../../docs/mistakes/2026-09-03_immediate-multiple-gold-rush.md); [no labour-quota cheap shares](../../../docs/mistakes/2026-09-04_cheap-share-euro-par.md); [retire paid-off `p`](../../../docs/mistakes/2026-09-08_unburned-p-after-cap.md); [no *inbreng in nijverheid* for unplanned work](../../../docs/mistakes/2026-09-10_inbreng-in-nijverheid-plan-ahead.md); [art. 53, 10° for the excess test](../../../docs/mistakes/2026-09-14_wrong-article-for-excess-test.md); [no multiple on the effort base](../../../docs/mistakes/2026-09-14_10x-on-the-effort-base.md); [no cap as a balance times `(1 + r)`](../../../docs/mistakes/2026-09-14_cap-as-balance-times-one-plus-r.md).
+**Prevention rules applied:** [no euro spot price on a unit](../../../docs/mistakes/2026-09-03_unit-price-on-growing-pool.md); [no day-one lifetime multiple](../../../docs/mistakes/2026-09-03_immediate-multiple-gold-rush.md); [no labour-quota cheap shares](../../../docs/mistakes/2026-09-04_cheap-share-euro-par.md); [paid-off work keeps no weight](../../../docs/mistakes/2026-09-08_unburned-p-after-cap.md); [no *inbreng in nijverheid* for unplanned work](../../../docs/mistakes/2026-09-10_inbreng-in-nijverheid-plan-ahead.md); [art. 53, 10° for the excess test](../../../docs/mistakes/2026-09-14_wrong-article-for-excess-test.md); [no multiple on the effort base](../../../docs/mistakes/2026-09-14_10x-on-the-effort-base.md); [no cap as a balance times `(1 + r)`](../../../docs/mistakes/2026-09-14_cap-as-balance-times-one-plus-r.md).
 
 Companions in this folder: [p-burn-remaining-cap.md](p-burn-remaining-cap.md) (accepted), [nested-mint-budgets.md](nested-mint-budgets.md) (accepted), [annex-terms.md](annex-terms.md) (contract terms), [publication-surfaces.md](publication-surfaces.md) (what the website may say before counsel drafts). The capital leg that shares this pool is the [capped participating bond](../capped-participating-bond/README.md) (open). Analysis: [belgian-tax-and-company-law.md](../../analysis/belgian-tax-and-company-law.md). Ruling catalog: [dvb-questions.md](../../analysis/dvb-questions.md). Symbols: [glossary.md](../../glossary.md).
 
-Sources consolidated here: [option-2 effort cap (2026-09-04)](../../../docs/log/2026-09-04_option-2-effort-cap.md), [hours-only ledgers and freeze (2026-09-09)](../../../docs/log/2026-09-09_hours-cap-and-project-contractor.md), [`P_t` distribution and cap opening (2026-09-10)](../../../docs/log/2026-09-10_pt-distribution-and-cap-opening.md), [repo review (2026-09-10)](../../../docs/log/2026-09-10_arms-length-10x-and-repo-review.md), ADRs [2026-09-02](../../../docs/decisions/2026-09-02_tax-aware-contribution-credits.md), [2026-09-04](../../../docs/decisions/2026-09-04_fee-cap-not-unit-price.md), [2026-09-08 burn](../../../docs/decisions/2026-09-08_p-burn-remaining-cap.md), [2026-09-08 nested](../../../docs/decisions/2026-09-08_nested-mint-budgets.md), [2026-09-09](../../../docs/decisions/2026-09-09_project-as-contractor.md), [2026-09-14 two bases](../../../docs/decisions/2026-09-14_two-bases-10x-off-effort.md), [2026-09-14 defaults](../../../docs/decisions/2026-09-14_exit-death-and-disallowance-defaults.md), [2026-09-14 one-row cap](../../../docs/decisions/2026-09-14_simplified-cap-one-row.md). The one-row cap supersedes the per-lot cap of [ADR 2026-09-03](../../../docs/decisions/2026-09-03_time-opened-fee-cap.md) for this path; working notes: [2026-09-14 simplified cap](../../../docs/log/2026-09-14_simplified-cap-and-r-as-not-interest.md).
+Sources consolidated here: [option-2 effort cap (2026-09-04)](../../../docs/log/2026-09-04_option-2-effort-cap.md), [hours-only ledgers and freeze (2026-09-09)](../../../docs/log/2026-09-09_hours-cap-and-project-contractor.md), [`P_t` distribution and cap opening (2026-09-10)](../../../docs/log/2026-09-10_pt-distribution-and-cap-opening.md), [repo review (2026-09-10)](../../../docs/log/2026-09-10_arms-length-10x-and-repo-review.md), ADRs [2026-09-02](../../../docs/decisions/2026-09-02_tax-aware-contribution-credits.md), [2026-09-04](../../../docs/decisions/2026-09-04_fee-cap-not-unit-price.md), [2026-09-08 burn](../../../docs/decisions/2026-09-08_p-burn-remaining-cap.md), [2026-09-08 nested](../../../docs/decisions/2026-09-08_nested-mint-budgets.md), [2026-09-09](../../../docs/decisions/2026-09-09_project-as-contractor.md), [2026-09-14 two bases](../../../docs/decisions/2026-09-14_two-bases-10x-off-effort.md), [2026-09-14 defaults](../../../docs/decisions/2026-09-14_exit-death-and-disallowance-defaults.md), [2026-09-14 one-row cap](../../../docs/decisions/2026-09-14_simplified-cap-one-row.md), and the four 2026-12-15 ADRs ([log](../../../docs/log/2026-12-15_months-sqrt-split-and-risk-in-the-rising-ceiling.md)). The one-row cap supersedes the per-lot cap of [ADR 2026-09-03](../../../docs/decisions/2026-09-03_time-opened-fee-cap.md) for this path; working notes: [2026-09-14 simplified cap](../../../docs/log/2026-09-14_simplified-cap-and-r-as-not-interest.md).
 
 ---
 
-## 1. Ledgers: one input, two columns
+## 1. Ledger: contribution-months on one row
 
-| Ledger | What | Job |
+| Item | What | Job |
 | --- | --- | --- |
-| Contribution points `c` | `hours × 100`, the same for everyone | Mint weights `p` |
-| Documented effort `f` (`e_i(n)` per year, `E_i` cumulative) | `hours × frozen band`, or a quoted effort in the annex | Invoice **ceiling** at cash-out (§5) |
+| Contribution-months `μ` | `months × φ`, with part-time factor `φ` ∈ {1.0, 0.75, 0.5, 0.25, 0.1} declared per quarter; a one-off task gets a size in months when it is accepted | The one input per person |
+| Documented effort `e_i(n)` (per year), `E_i` (cumulative) | Accepted `μ` × the **monthly band** frozen at accept | The base of the ceiling (§5) |
 
-- **Hours** are the one degree of freedom per accepted item (role hours/week, task estimate, project estimate). Log `c` and `f` when the work is **accepted**.
-- **Hardware and equipment are not documented effort.** They do not enter `f`, `E`, `c`, or `p`, and they are not reimbursed from `P^C_t`. When a contributor wants to put money in so an experiment can have a tool, that cash goes through the [capped participating bond](../capped-participating-bond/README.md#81-hardware-for-experiments): the CV buys the tool and lends it. [ADR 2026-09-14 hardware](../../../docs/decisions/2026-09-14_hardware-via-bond-and-loan.md).
-- 100 points/hour only renames hours. It must never be chosen *because* the work is €100/hour; industry rates stay off the points rule.
-- **Do not** mint `p` from `f` (that reconstructs `w = df/dp` in €/`p`). **Do not** derive points from euros (`c = f / rate`, `hours = budget / band`, a mint sized from a valuation). `× €1` on dimensionless points is a published par.
-- A band is frozen at join / accept (or at contractor join for a project entity). Contract wording: `f` is quoted effort for a **ceiling**; there is no hourly invoice; compensation is a contingent success fee **if** a pool exists. Never “fees he would normally have invoiced.”
+- A circle that does **not** include the contributor accepts the declared `φ` and the size of a one-off task. Nobody accepts their own. Members have an objection window. Log `μ` and `e` when the work is **accepted**.
+- **Hardware and equipment are not documented effort.** They do not enter `e` or `E`, and they are not reimbursed from `P^C_t`. When a contributor wants to put money in so an experiment can have a tool, that cash goes through the [capped participating bond](../capped-participating-bond/README.md#81-hardware-for-experiments): the CV buys the tool and lends it. [ADR 2026-09-14 hardware](../../../docs/decisions/2026-09-14_hardware-via-bond-and-loan.md).
+- **Do not** derive months from euros (`μ = budget / band`, a size chosen to reach an amount, a ceiling sized from a valuation).
+- A monthly band is a rate-card line per full-time month, frozen at join / accept (or at contractor join for a project entity). Contract wording: `E` is quoted effort for a **ceiling**; there is no monthly invoice; compensation is a contingent success fee **if** a pool exists. Never "fees he would normally have invoiced."
+- **One row per beneficial owner.** A person and any company they control are one row; a project entity is one row (§4).
 
-## 2. Mint
+## 2. No mint (retired 2026-12-15)
 
-`p = c0 · c^k` on the **global** curve (early `Δc` mints more `Δp`). `p` is a dimensionless weight: non-transferable, off-chain, no peer market, no euro quote of `dc/dp`, no dashboard of remaining euros per `p`. Transfer only to treasury, on death, or to a successor vehicle of the same beneficial owner (§8).
+There are no weights `p`, no points `c` and no mint curve any more. The remaining ceiling `rem_i` (§5) is the only number that sets a person's share of the pool. The row is non-transferable, off-chain, without a price and without a peer market: see the [forbidden-features list](../../README.md#forbidden-features-every-contribution-row). Transfer only to treasury, on death, or to a successor vehicle of the same beneficial owner (§8).
 
-Sub-projects mint local `p_j` without moving global `c` until the parent spends a mint budget; that root `p` is credited to the **project entity** (§7).
+Sub-projects keep a gate: the parent admits contribution-months to the **project entity's row** per period; unadmitted work does not touch the parent pool (§7).
 
 ## 3. Pool `P_t`
 
@@ -39,20 +39,24 @@ P_t = min(policy % of profit or EBITDA,
 
 - A **flow**, one pot, set each fiscal year. Not an automatic % of turnover. May be **zero**.
 - **Bound discretion:** the regulation states the waterfall; the board **shall** open the pool when the waterfall is positive **unless** solvency forbids; named persons then have a payable. Too automatic → a right on surplus (dividend facts, or a receivable). Too discretionary → cannot provision; VenB first.
-- **Default-in.** Every eligible holder is allocated. Opt-out or a missed invoice deadline **forfeits** that slice to **operating reserves** — never back into a certificate pot — and still haircuts `p` (§6).
+- **Default-in.** Every eligible holder is allocated. Opt-out or a missed invoice deadline **forfeits** that slice to **operating reserves** — never back into a certificate pot — and the slice still counts against the row (§4).
 - **Same fiscal year:** work in year `Y` may sit in `P_Y`; invoice in the year of `P_t`, pool quoted **VAT-exclusive**. That is what makes the fee a same-year deductible cost instead of stacked VenB. It also means a year with `P_t = 0` is what keeps contingency real (DVB **(c)**, **(e)**).
-- **Where an investor leg exists**, `P_t` is **split first** into `P^C_t` and `P^I_t` before anything below happens, and only `P^C_t` is divided by `p` — [capped-participating-bond §4](../capped-participating-bond/README.md). That path also pins the yearly order of operations for both legs; where the two specs describe the same year, its §4.1 governs the sequence.
+- **Where an investor leg exists**, `P_t` is **split first** into `P^C_t` and `P^I_t` before anything below happens, and only `P^C_t` is split by the √ rule — [capped-participating-bond §4](../capped-participating-bond/README.md). That path also pins the yearly order of operations for both legs; where the two specs describe the same year, its §4.1 governs the sequence.
 - Unallocated profit is Refaqt’s to invest in the mission.
 
 ## 4. Payout
 
 ```
-gross_i = P^C_t · p_i / Σ p                  # P^C_t = P_t where there is no investor leg (§3)
-alloc_i = min(gross_i, max(0, rem_i))        # rem_i from the row (§5), before this vintage
+gross_i  = P^C_t · √rem_i / Σ_j √rem_j       # rows with rem_j > 0; P^C_t = P_t without an investor leg (§3)
+alloc_i  = min(gross_i, rem_i)               # rem_i from the row (§5), before this vintage
 invoice_i = alloc_i                          # on default-in; VAT on top
 ```
 
-`hours × band` is the ceiling, not the invoice. Nobody is owed anything while `P_t` is zero. `alloc_i` counts against the row whether or not it is invoiced, so a forfeited slice consumes cap exactly like cash does.
+The part of `P^C_t` that a row cannot absorb (`gross_i > rem_i`) is split again over the rows that still have `rem > 0`, by the same rule, until the pool is used or every row is at zero. What is left goes to operating reserves.
+
+Why the square root: a split in proportion to the ceiling makes every row wait the same number of years. The square root lets small rows finish early, while the largest row still gets the most every year. Example, pool €10,000 a year, no opening: rows of €1,000 / €20,000 / €100,000 get €646 / €2,890 / €6,463 in year 1 and are paid in full in years 2 / 9 / 13; a proportional split pays all three in full in year 13 ([ADR](../../../docs/decisions/2026-12-15_split-by-square-root-of-remaining-ceiling.md)).
+
+Documented effort is the base of the ceiling, not the invoice. Nobody is owed anything while `P_t` is zero. `alloc_i` counts against the row whether or not it is invoiced, so a forfeited slice consumes the ceiling exactly like cash does. The √ is taken inside the contributor leg only; the leg split `θ` against the holder leg stays linear.
 
 ## 5. Cap and opening — one row per contributor
 
@@ -60,7 +64,7 @@ invoice_i = alloc_i                          # on default-in; VAT on top
 
 | Symbol | Meaning |
 | --- | --- |
-| `e_i(n)` | Documented effort **accepted in year `n`**: hours × the band frozen at accept, or a quoted effort. A flow. |
+| `e_i(n)` | Documented effort **accepted in year `n`**: contribution-months × the monthly band frozen at accept (§1). A flow. |
 | `E_i(n)` | Cumulative documented effort: `E_i(n−1) + e_i(n)`. |
 | `a_i(n)` | This vintage's allocation (§4), counted **whether or not it is invoiced**. |
 | `A_i(n)` | Cumulative allocations. |
@@ -100,7 +104,7 @@ Two further consequences of one row:
 - **A parameter change hits everyone at once.** There is no lot vintaging, so a GA/board vote on `r` or `k` moves every contributor's ceiling in the same year. The existing rule still holds: a reduction applies to **future opening** only, and cap already opened is honoured ([annex-terms.md](annex-terms.md) clause 13).
 - **Sunset `T` changes shape.** There is no lot to lapse. If a duration bound is still wanted, it stops the **opening** (`O` frozen after `T` years) while `rem` stays invoiceable. The lid is the amount bound. DVB **(g)**, open question.
 
-**The multiple `k` for time-based work is at or near 1×.** Under [ADR 2026-09-14 (two bases, Proposed)](../../../docs/decisions/2026-09-14_two-bases-10x-off-effort.md) option 2 does not carry the large upside: writing the ceiling as `k × hours × frozen band` hands the administration the comparable, so every euro above 1× has to be argued as a risk premium on a wage-like benchmark ([review §1.5](../../../docs/log/2026-09-10_arms-length-10x-and-repo-review.md)). Worked examples in this repo use a small `k` (the older `k = 3` illustration at most); the large upside lives on the [scoped-royalty path](../scoped-royalty-cred-q/README.md) and/or [cash shares](../cash-shares-residual/README.md). `k` and `r` remain GA/board policy parameters, a fee cap, never a published return. Do not book the cap as a receivable; do not call `r` interest (§5.2).
+**The size of `k` is open.** Under [ADR 2026-09-14 (two bases, Proposed)](../../../docs/decisions/2026-09-14_two-bases-10x-off-effort.md) option 2 targets at or near 1×: writing the ceiling as `k × documented effort` hands the administration the comparable, so every euro above 1× has to be argued as a risk premium on a wage-like benchmark ([review §1.5](../../../docs/log/2026-09-10_arms-length-10x-and-repo-review.md)). Since [ADR 2026-12-15 one system](../../../docs/decisions/2026-12-15_one-time-based-system-no-royalty.md) the scoped royalty is no longer a base for the large upside; what is left is [cash shares](../cash-shares-residual/README.md) or fallback B below. The rising ceiling already prices the risk that actually happened (paid early → little opening; paid late → more); the [2026-12-15 log](../../../docs/log/2026-12-15_months-sqrt-split-and-risk-in-the-rising-ceiling.md) shows why no probability of success has to be estimated, and what the ex-ante file for `r` and `k` must still contain. Worked examples use `k = 3` at most. `k` and `r` remain GA/board policy parameters, a fee cap, never a published return. Do not book the cap as a receivable; do not call `r` interest (§5.2).
 
 **Fallback B — gated `k = 10` on effort (documented, not the recommended base).** The 2026-09-10 discussion path (lots; 1× in the first unpaid year; opening so that ~10 fully unpaid years reach 10×; freeze when that lot’s 1× is paid) remains the honest way to argue a large multiple **as a success fee** if the two-bases decision is not taken. If used, file it as one **ex ante** argument: a ceiling that pays 10× only where a lot waited ~10 years fully unpaid, and 0 in every branch where `P_t` never arrives, has an **expected value near 1×** — a no-cure-no-pay contingent fee, not a 26%/year yield. It must be **evidenced**: real years with `P_t = 0`, real rows that lapsed unpaid, and a regulation that does not promise the multiple. Note that fallback B was written against the **per-lot** cap and a steeper opening path; reviving it means reviving that machinery as well as raising `k`, so it is now two decisions, not one. The more reliably the pool pays every year, the weaker it gets (tension with **(e)**). Expect DVB to confirm the box and hand the number back as a condition; a later trim of `k` lands on the CV as a partial disallowance (§10), not on the contributor. DVB **(p)**.
 
@@ -119,35 +123,28 @@ This is the argument to make, in this order. It is a DVB hypothesis, not a rulin
 
 Do not plan on the administration reading this carelessly. The Dienst Voorafgaande Beslissingen looks at substance and naming will not move it; the box can still be confirmed if the facts support it. Plan for a reader who is right.
 
-## 6. Burn (accepted)
+## 6. Burn (retired 2026-12-15)
 
-```
-if rem_i <= 0:  p_i ← 0
-else:           p_i ← p_i · (rem_i − alloc_i) / rem_i
-```
+The fractional burn of `p` ([ADR 2026-09-08](../../../docs/decisions/2026-09-08_p-burn-remaining-cap.md)) is superseded: there is no `p` to burn. Its job, that paid-off work does not keep a claim on later pools, now follows from the split itself. A row with `rem = 0` has weight `√0 = 0`. The lid (`cap ≤ k · E`) still bounds how far a long-unpaid row can grow, and with it that row's share of later pools. The [burn note](p-burn-remaining-cap.md) stays as the record.
 
-Applied every vintage from the start, on the one row, haircut on `alloc_i` **including forfeited slices**. Invariant: `p / rem` is unchanged by a payout until `rem` hits 0. While the row is unpaid `rem` grows, so `p / rem` falls and a later payout burns fewer weights per euro — the **lid** (`cap ≤ k · E`) is what bounds that effect and keeps `p` retiring. Without a lid this term runs away and weight never retires. Full note and guards: [p-burn-remaining-cap.md](p-burn-remaining-cap.md), [ADR 2026-09-08](../../../docs/decisions/2026-09-08_p-burn-remaining-cap.md).
+## 7. Sub-projects (accepted, in contribution-months since 2026-12-15)
 
-Why this is not a unit price of `p`, in the order to argue it: **first**, a ceiling is not consideration “to be received” (WBTW art. 26) while `P_t` may be zero — remaining `p` is a claim on nothing until a pool exists; **second**, as support, the implied `rem_i / p_i` differs by person and mint date, so it is not a rate that converts every outstanding token the same way. Do not publish `rem / p`. DVB **(i)**, **(j)**.
+Two accepted pieces, one mechanism copied one level down — [nested-mint-budgets.md](nested-mint-budgets.md), with the units of [ADR 2026-12-15 √ split](../../../docs/decisions/2026-12-15_split-by-square-root-of-remaining-ceiling.md):
 
-## 7. Sub-projects (accepted)
+- **Gate** ([ADR 2026-09-08](../../../docs/decisions/2026-09-08_nested-mint-budgets.md)): unofficial work is logged on a local project ledger (contribution-months and personal documented effort) and does not touch the parent pool. The parent admits a budget of contribution-months per period to the **project entity's row**; failed projects get 0. Stream, not buyout; never sized from a euro valuation.
+- **Cash path** ([ADR 2026-09-09](../../../docs/decisions/2026-09-09_project-as-contractor.md)): the **project entity** has one row, a frozen project band, and `E_j` = admitted contribution-months × band. It takes its share of `P_t` by the √ rule like a person and invoices it; the euros land in a **subpool**, split inside the project by `√` of each person's remaining project ceiling, by the same rule. Contributors do not invoice `P_t` for this work. The ceiling clock on `E_j` starts at first admission, not at unofficial accept.
 
-Two accepted pieces, one mechanism copied one level down — [nested-mint-budgets.md](nested-mint-budgets.md):
-
-- **Mint gate** ([ADR 2026-09-08](../../../docs/decisions/2026-09-08_nested-mint-budgets.md)): unofficial work logs local `c_j`, `p_j`, personal `f` and does not move parent `c`. The parent spends a point budget `A_{t,j}` / `B_{t,j}` per period; failed projects get 0. Stream, not buyout; never sized from a euro valuation.
-- **Cash path** ([ADR 2026-09-09](../../../docs/decisions/2026-09-09_project-as-contractor.md)): the **project entity** holds the root `p`, has a frozen project band and `f_j` = admitted hours × band, invoices `P_t` like a person, and euros land in a **subpool** split by `p_j` and clipped by personal `f`. Contributors do not invoice `P_t` for this work. Fee-cap clock on `f_j` starts at first root-`p` eligibility, not at unofficial accept.
-
-Two levels to start; linear `p_j` first. Someone legal must invoice for a database entity — DVB **(o)**.
+Two levels to start. Someone legal must invoice for a database entity — DVB **(o)**.
 
 ## 8. Exit, death, succession (default, Proposed)
 
 Rule for an unpaid opened cap when a holder leaves — [ADR 2026-09-14 defaults](../../../docs/decisions/2026-09-14_exit-death-and-disallowance-defaults.md):
 
-| Event | The row | `p` |
-| --- | --- | --- |
-| **Death**, or transfer to a **successor vehicle** of the same beneficial owner (BV merger, estate) | Continues **as if present**: the row keeps opening while `U > 0` and keeps invoicing (estate / successor invoices) until `rem` is exhausted or a sunset hits | Unchanged; burns as euros are taken |
-| **Voluntary exit** (resignation, *uittreding*) | `r := 0` from the exit date, so `O` stops growing; the already-opened remainder stays invoiceable without time limit | Unchanged; burns as euros are taken |
-| **Exclusion** (bad leaver, *uitsluiting*) | The row **lapses** to operating reserves at the exclusion date (`cap := 0`) | Retired (`p := 0`) |
+| Event | The row |
+| --- | --- |
+| **Death**, or transfer to a **successor vehicle** of the same beneficial owner (BV merger, estate) | Continues **as if present**: the row keeps opening while `U > 0` and keeps invoicing (estate / successor invoices) until `rem` is exhausted or a sunset hits |
+| **Voluntary exit** (resignation, *uittreding*) | `r := 0` from the exit date, so `O` stops growing; the already-opened remainder stays invoiceable without time limit |
+| **Exclusion** (bad leaver, *uitsluiting*) | The row **lapses** to operating reserves at the exclusion date (`cap := 0`), so its weight in later splits is zero |
 
 One row makes this simpler than the per-lot version it replaces: three events, three one-line effects. Same table one level down for the subpool. Membership (governance share) and the credit are separate: leaving the CV as a member does not by itself lapse a row; the contract governs. Tax: whether a lapse is a taxable event or simply no invoice is DVB **(r)** — the same shape as **(g)**.
 
@@ -162,7 +159,7 @@ Two different failure modes that earlier notes blurred into one “recharacteris
 | Driver | Failure | Who pays | Guard in this spec |
 | --- | --- | --- | --- |
 | **Size** (`k` too high for the documented work) | Partial disallowance of the **excess** under art. 53, 10°; burden of proof on the administration; VenB on the add-back; a *belastingverhoging* ≥ 10% blocks offsetting losses, DBI, innovation deduction against that supplement (art. 206/3 §1) | The **CV** (§9) | `k` at or near 1× on effort (§5); the large upside on another base |
-| **Shape** — membership as the key, points as the key while calling it a dividend, ROI language, unbounded claim on all future surplus | Requalified as **hidden dividend**: no deduction on the whole fee, 30% RV with the **CV as debtor** (grossed up if not withheld), VAT deduction exposed | CV; contributor only if RV is passed on | Points are a fee story; membership share separate; no ROI language; bounded ceiling |
+| **Shape** — membership as the key, points as the key while calling it a dividend, ROI language, unbounded claim on all future surplus | Requalified as **hidden dividend**: no deduction on the whole fee, 30% RV with the **CV as debtor** (grossed up if not withheld), VAT deduction exposed | CV; contributor only if RV is passed on | Contribution-months are a fee story; membership share separate; no ROI language; bounded ceiling |
 | **Shape** — subordination (time, place, tools, hierarchy, exclusivity) | Requalified as **wage**: employer + employee RSZ, PIT, arrears | Both | Genuine contractors; staff-like people on euro payroll; monthly internal ledger is not an employment contract |
 
 ## 11. What this spec does not accept
@@ -170,14 +167,18 @@ Two different failure modes that earlier notes blurred into one “recharacteris
 - Option 1 (dividend on labour-quota shares) — every variant is a [dead-end](../../dead-ends/README.md).
 - Unparking [vintage lots](../../parked/vintage-pools.md). The lot concept is now retired for this path too: the cap is one row per contributor (§5). Record date `Y+1` and the full vintage machinery stay out.
 - A ceiling written as a running balance times `(1 + r)`: unbounded, it deletes freeze, and it is the arithmetic of a loan ([mistake 2026-09-14](../../../docs/mistakes/2026-09-14_cap-as-balance-times-one-plus-r.md)).
-- Any euro par on `p`, transferable `p`, a peer market, a GA-set “price,” `c × €1`.
+- Any feature on the [forbidden-features list](../../README.md#forbidden-features-every-contribution-row): transferable, on a ledger outside the CV, a price, a euro value or floor, a drawable account, a share right, return language.
+- An internal market, a redemption window, or an offshore wrapper ([ADR 2026-12-15](../../../docs/decisions/2026-12-15_forbidden-features-no-market-no-offshore.md)).
+- A royalty, product graph or Cred score as a split key ([ADR 2026-12-15 one system](../../../docs/decisions/2026-12-15_one-time-based-system-no-royalty.md)).
 - A large multiple on the effort base as the recommended design (fallback only, §5).
 - Attributing product revenue to projects.
 - Hardware or equipment on the effort row, or reimbursed from `P^C_t`. That cost is capital: [capped-participating-bond §8.1](../capped-participating-bond/README.md#81-hardware-for-experiments).
 
 ## 12. Open questions
 
-- The values of `r` and `k`. Worked examples use `r = 0.25` and `k = 3`; neither is set. `k` is what makes the whole thing filable, so it cannot stay open for ever.
+- The values of `r` and `k`. Worked examples use `r = 0.25` and `k = 3`; neither is set. `k` is what makes the whole thing filable, so it cannot stay open for ever. The scheme-level ex-ante file that must justify them: [2026-12-15 log](../../../docs/log/2026-12-15_months-sqrt-split-and-risk-in-the-rising-ceiling.md).
+- Monthly band values; the objection window for a declared part-time factor.
+- Whether the √ split needs a guard against many small rows created by people accepting each other's months, beyond the acceptance rules and one row per beneficial owner.
 - Whether a sunset `T` sits on top (**(g)**), and its length. Under one row it stops the opening, it does not lapse a lot (§5.1).
 - Whether the contributor statement (§5.2 point 7, [annex-terms.md](annex-terms.md) clause 24) needs a fixed template before anyone receives one.
 - Who may invoice: BV only, or also *eenmanszaak* / foreign contractors (forcing a BV selects for people who already have a company — see the [adoption constraint](../../README.md#adoption-constraint)).
@@ -188,4 +189,4 @@ Two different failure modes that earlier notes blurred into one “recharacteris
 
 ## 13. DVB items that apply
 
-Core **(a)–(d)**; **(e)–(f)** for the yearly pool, default-in and forfeiture; **(h)–(j)** on the ceiling and the burn, with **(h)** rewritten for the one-row cap and now also asking the accounting question (§5.2 point 6); **(r)** exit / death; **(p)** only for fallback B; **(g)** if a sunset is used; **(k)–(o)** if nested projects are in scope. Catalog: [dvb-questions.md](../../analysis/dvb-questions.md). File for the box, not for the number.
+Core **(a)–(d)**; **(e)–(f)** for the yearly pool, default-in and forfeiture; **(h)** on the ceiling, rewritten for the one-row cap and now also asking the accounting question (§5.2 point 6); **(i)–(j)** lapse with `p` (2026-12-15); **(r)** exit / death; **(p)** only for fallback B; **(g)** if a sunset is used; **(k)–(o)** if nested projects are in scope. Catalog: [dvb-questions.md](../../analysis/dvb-questions.md). File for the box, not for the number.
