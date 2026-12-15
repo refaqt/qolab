@@ -17,7 +17,7 @@ Sources consolidated here: [option-2 effort cap (2026-09-04)](../../../docs/log/
 | Contribution-months `μ` | `months × φ`, with part-time factor `φ` ∈ {1.0, 0.75, 0.5, 0.25, 0.1} declared per quarter; a one-off task gets a size in months when it is accepted | The one input per person |
 | Documented effort `e_i(n)` (per year), `E_i` (cumulative) | Accepted `μ` × the **monthly band** frozen at accept | The base of the ceiling (§5) |
 
-- A circle that does **not** include the contributor accepts the declared `φ` and the size of a one-off task. Nobody accepts their own. Members have an objection window. Log `μ` and `e` when the work is **accepted**.
+- Each contribution is a pull request that states the `φ` or the task size asked for. **Proposed 2026-12-15:** one reviewer drawn at random from the same circle accepts it, and a monthly random comparison across all members checks the sizes ([ADR](../../../docs/decisions/2026-12-15_random-reviewer-and-monthly-pairwise-check.md); [docs/governance.md](../../../docs/governance.md) §7). Until that is tested, a circle that does **not** include the contributor accepts. Nobody accepts their own. Members have an objection window. Log `μ` and `e` when the work is **accepted**.
 - **Hardware and equipment are not documented effort.** They do not enter `e` or `E`, and they are not reimbursed from `P^C_t`. When a contributor wants to put money in so an experiment can have a tool, that cash goes through the [capped participating bond](../capped-participating-bond/README.md#81-hardware-for-experiments): the CV buys the tool and lends it. [ADR 2026-09-14 hardware](../../../docs/decisions/2026-09-14_hardware-via-bond-and-loan.md).
 - **Do not** derive months from euros (`μ = budget / band`, a size chosen to reach an amount, a ceiling sized from a valuation).
 - A monthly band is a rate-card line per full-time month, frozen at join / accept (or at contractor join for a project entity). Contract wording: `E` is quoted effort for a **ceiling**; there is no monthly invoice; compensation is a contingent success fee **if** a pool exists. Never "fees he would normally have invoiced."
@@ -171,6 +171,7 @@ Two different failure modes that earlier notes blurred into one “recharacteris
 - An internal market, a redemption window, or an offshore wrapper ([ADR 2026-12-15](../../../docs/decisions/2026-12-15_forbidden-features-no-market-no-offshore.md)).
 - A royalty, product graph or Cred score as a split key ([ADR 2026-12-15 one system](../../../docs/decisions/2026-12-15_one-time-based-system-no-royalty.md)).
 - A large multiple on the effort base as the recommended design (fallback only, §5).
+- Growing euro containers (a unit of €100 that grows €10 a month to €1,000, filled newest first, invoiced when full): it pays above 1× in a company that never misses a year ([2026-12-15 container review](../../../docs/log/2026-12-15_container-model-review.md)).
 - Attributing product revenue to projects.
 - Hardware or equipment on the effort row, or reimbursed from `P^C_t`. That cost is capital: [capped-participating-bond §8.1](../capped-participating-bond/README.md#81-hardware-for-experiments).
 
@@ -178,7 +179,7 @@ Two different failure modes that earlier notes blurred into one “recharacteris
 
 - The values of `r` and `k`. Worked examples use `r = 0.25` and `k = 3`; neither is set. `k` is what makes the whole thing filable, so it cannot stay open for ever. The scheme-level ex-ante file that must justify them: [2026-12-15 log](../../../docs/log/2026-12-15_months-sqrt-split-and-risk-in-the-rising-ceiling.md).
 - Monthly band values; the objection window for a declared part-time factor.
-- Whether the √ split needs a guard against many small rows created by people accepting each other's months, beyond the acceptance rules and one row per beneficial owner.
+- Whether the √ split needs a guard against many small rows created by people accepting each other's months, beyond the acceptance rules and one row per beneficial owner. The random reviewer and the monthly random comparison are the proposed guard ([ADR 2026-12-15, Proposed](../../../docs/decisions/2026-12-15_random-reviewer-and-monthly-pairwise-check.md)).
 - Whether a sunset `T` sits on top (**(g)**), and its length. Under one row it stops the opening, it does not lapse a lot (§5.1).
 - Whether the contributor statement (§5.2 point 7, [annex-terms.md](annex-terms.md) clause 24) needs a fixed template before anyone receives one.
 - Who may invoice: BV only, or also *eenmanszaak* / foreign contractors (forcing a BV selects for people who already have a company — see the [adoption constraint](../../README.md#adoption-constraint)).

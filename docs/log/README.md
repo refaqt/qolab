@@ -47,3 +47,4 @@ Chronological record of work. Entries: `YYYY-MM-DD_topic.md`. Every entry needs 
 | 2026-12-15 | [What Web3 and cooperative communities teach QOLAB about five token problems](2026-12-15_web3-answers-to-five-token-problems.md) | cross-cutting / dead-end (offshore wrapper) | finance, business-dev | 0 |
 | 2026-12-15 | [Months instead of hours, a √ split, one system; does the rising ceiling already price risk?](2026-12-15_months-sqrt-split-and-risk-in-the-rising-ceiling.md) | option-2 / governance leg / cross-cutting | finance, business-dev | 0 |
 | 2026-12-15 | [Grants that could fund the token and governance system](2026-12-15_grants-for-token-and-governance-system.md) | cross-cutting (funding) | finance, business-dev | 0 |
+| 2026-12-15 | [Growing euro containers compared with the live design](2026-12-15_container-model-review.md) | option-2 / dead-end (containers) / governance | finance, business-dev | 0 |

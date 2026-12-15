@@ -25,3 +25,4 @@ Architecture Decision Records. One file per decision: `YYYY-MM-DD_topic.md`. Whi
 | 2026-12-15 | [Split the contributor pool by the square root of each remaining ceiling; retire `p`](2026-12-15_split-by-square-root-of-remaining-ceiling.md) |
 | 2026-12-15 | [One time-based system for everyone; the scoped royalty is not pursued](2026-12-15_one-time-based-system-no-royalty.md) |
 | 2026-12-15 | [Forbidden features for every contribution row; no internal market; no offshore wrapper](2026-12-15_forbidden-features-no-market-no-offshore.md) |
+| 2026-12-15 | [A random reviewer from the same circle per contribution, and a monthly random comparison](2026-12-15_random-reviewer-and-monthly-pairwise-check.md) (Proposed) |

@@ -22,6 +22,7 @@ Several distinct token systems have been sketched. This page says which one is l
 | **Bonding-curve shares with cheap grant value** | **Dead-end** | A steep curve mints almost everything at the origin | [dead-ends/README.md](dead-ends/README.md) |
 | ***Inbreng in nijverheid* as later reward** | **Dead-end** | Needs a plan-ahead commitment and a revisor before issuance | [dead-ends/README.md](dead-ends/README.md) |
 | **`S ← S − €` burn at euro par** | **Dead-end (sketch)** | 1 `S` = €1 | [dead-ends/README.md](dead-ends/README.md) |
+| **Growing euro containers** (€100 per container, +€10 a month to €1,000, newest first) | **Dead-end (sketch)**; its random reviewer and monthly comparison are taken as a proposal | Pays above 1× even when the company pays every year; a euro size, the rate and 10× sit on every unit | [dead-ends/README.md](dead-ends/README.md); [2026-12-15 log](../docs/log/2026-12-15_container-model-review.md) |
 | **`v = pool / N` unit price** | **Withdrawn** | Wait-and-run, idle pool, stacked VenB | [dead-ends/README.md](dead-ends/README.md) |
 | **Offshore DAO wrapper for profit and IP** (e.g. Marshall Islands DAO LLC) | **Dead-end** (research finding, no ADR) | Belgian-resident people are taxed on their pay wherever it comes from; an entity run from Belgium is a Belgian taxpayer; the IP return stays where the design work is done | [dead-ends/README.md](dead-ends/README.md) |
 
