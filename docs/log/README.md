@@ -45,3 +45,4 @@ Chronological record of work. Entries: `YYYY-MM-DD_topic.md`. Every entry needs 
 | 2026-11-19 | [A share option beside option 2, compared with a convertible contingent fee](2026-11-19_option-beside-p-vs-convertible-fee.md) | cross-cutting / contract tokens / governance leg | finance, business-dev | 0 |
 | 2026-11-20 | [Transferable `p` token on an x·y = k curve with a 10% buyback and a "never falls" price](2026-11-20_amm-p-token-with-buyback-ratchet.md) | cross-cutting / new sketch | finance, business-dev | 0 |
 | 2026-12-15 | [What Web3 and cooperative communities teach QOLAB about five token problems](2026-12-15_web3-answers-to-five-token-problems.md) | cross-cutting / dead-end (offshore wrapper) | finance, business-dev | 0 |
+| 2026-12-15 | [Grants that could fund the token and governance system](2026-12-15_grants-for-token-and-governance-system.md) | cross-cutting (funding) | finance, business-dev | 0 |
