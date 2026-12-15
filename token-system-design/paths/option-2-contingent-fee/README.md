@@ -171,7 +171,6 @@ Two different failure modes that earlier notes blurred into one “recharacteris
 - An internal market, a redemption window, or an offshore wrapper ([ADR 2026-12-15](../../../docs/decisions/2026-12-15_forbidden-features-no-market-no-offshore.md)).
 - A royalty, product graph or Cred score as a split key ([ADR 2026-12-15 one system](../../../docs/decisions/2026-12-15_one-time-based-system-no-royalty.md)).
 - A large multiple on the effort base as the recommended design (fallback only, §5).
-- Growing euro containers (a unit of €100 that grows €10 a month to €1,000, filled newest first, invoiced when full): it pays above 1× in a company that never misses a year ([2026-12-15 container review](../../../docs/log/2026-12-15_container-model-review.md)).
 - Attributing product revenue to projects.
 - Hardware or equipment on the effort row, or reimbursed from `P^C_t`. That cost is capital: [capped-participating-bond §8.1](../capped-participating-bond/README.md#81-hardware-for-experiments).
 

@@ -4,7 +4,7 @@
 - **Status:** Proposed. The general circle tests it by consent, with a review date.
 - **Amends:** the acceptance rule "a circle that does not include the contributor accepts" in [ADR 2026-12-15 contribution-months](2026-12-15_effort-in-contribution-months.md) point 2, [docs/governance.md](../governance.md) §7 and the [option-2 spec](../../token-system-design/paths/option-2-contingent-fee/README.md) §1.
 - **Does not change:** contribution-months, the part-time factor steps, the monthly band, the one-row ceiling, the √ split, the objection window, the guardian circle's sample audits, one row per beneficial owner.
-- **Source:** the container-model proposal, reviewed in the [2026-12-15 log](../log/2026-12-15_container-model-review.md). Only its review steps are taken; its growing euro containers are not.
+- **Source:** the review steps of a founder proposal of 2026-12-15. Its payout rules were not taken.
 
 ## Context
 
