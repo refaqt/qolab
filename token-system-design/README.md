@@ -23,8 +23,9 @@ Several distinct token systems have been sketched. This page says which one is l
 | ***Inbreng in nijverheid* as later reward** | **Dead-end** | Needs a plan-ahead commitment and a revisor before issuance | [dead-ends/README.md](dead-ends/README.md) |
 | **`S ← S − €` burn at euro par** | **Dead-end (sketch)** | 1 `S` = €1 | [dead-ends/README.md](dead-ends/README.md) |
 | **`v = pool / N` unit price** | **Withdrawn** | Wait-and-run, idle pool, stacked VenB | [dead-ends/README.md](dead-ends/README.md) |
+| **Offshore DAO wrapper for profit and IP** (e.g. Marshall Islands DAO LLC) | **Dead-end** (research finding, no ADR) | Belgian-resident people are taxed on their pay wherever it comes from; an entity run from Belgium is a Belgian taxpayer; the IP return stays where the design work is done | [dead-ends/README.md](dead-ends/README.md) |
 
-Cross-cutting: [analysis/belgian-tax-and-company-law.md](analysis/belgian-tax-and-company-law.md) (tax, VAT, company law, option 1 vs 2) and [analysis/dvb-questions.md](analysis/dvb-questions.md) (ruling catalog **(a)–(s)**). Spreadsheets for the 2026-09-03 and 2026-09-07 iterations: [spreadsheets/](spreadsheets/).
+Cross-cutting: [analysis/belgian-tax-and-company-law.md](analysis/belgian-tax-and-company-law.md) (tax, VAT, company law, option 1 vs 2) and [analysis/dvb-questions.md](analysis/dvb-questions.md) (ruling catalog **(a)–(s)**). What Web3 and cooperative communities teach on valuation, risk, tax timing, governance and liquidity, with source notes: [2026-12-15 log](../docs/log/2026-12-15_web3-answers-to-five-token-problems.md), [analysis/2026-12-15_web3-research/](analysis/2026-12-15_web3-research/README.md). Spreadsheets for the 2026-09-03 and 2026-09-07 iterations: [spreadsheets/](spreadsheets/).
 
 ## Two bases, two tests (proposed)
 
