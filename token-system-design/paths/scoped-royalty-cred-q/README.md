@@ -1,4 +1,6 @@
-# Scoped royalty / Cred-weighted euro-par Q (viable path)
+# Scoped royalty / Cred-weighted euro-par Q (not pursued)
+
+> **Not pursued (2026-12-15).** One time-based system rewards every accepted contribution, including work that cannot be linked to a product ([ADR one system](../../../docs/decisions/2026-12-15_one-time-based-system-no-royalty.md)). This note stays as the record.
 
 **Status: viable; proposed base for the large upside.** Not the live spec. [ADR 2026-09-14 (two bases, Proposed)](../../../docs/decisions/2026-09-14_two-bases-10x-off-effort.md) makes this path — or [cash shares](../cash-shares-residual/README.md) — the place where a 10×-shaped return on a contribution is an ordinary outcome, while [option 2](../option-2-contingent-fee/README.md) stays at or near 1× on documented effort. Nothing here is accepted until counsel and a DVB prefiling have seen it. Design input, not a ruling.
 

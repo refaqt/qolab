@@ -3,6 +3,7 @@
 - **Date:** 2026-09-09
 - **Status:** Accepted (design) for the nested **cash path**. Tax characterisation remains a DVB hypothesis.
 - **Amends:** [2026-09-08 nested mint budgets](2026-09-08_nested-mint-budgets.md) points 1, 4, and 6 (who holds root `p`, what `p_j` splits, where euros land). **Does not un-accept** the mint gate: unofficial work still does not move parent `c`; parent still spends `A_{t,j}` / `B_{t,j}`.
+- **Amended by** [ADR 2026-12-15 √ split](2026-12-15_split-by-square-root-of-remaining-ceiling.md): the project entity has one row; the subpool is split by `√` of each person's remaining project ceiling, not by `p_j`.
 - **Does not accept** option 1 vs 2. **Does not unpark** vintage lots. **Does not revive** cheap-share, bonding-curve shares, or `c × €1`. **Does not** attribute product revenue (or sale proceeds) to projects.
 
 ## Context

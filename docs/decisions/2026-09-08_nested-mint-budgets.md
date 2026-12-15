@@ -2,6 +2,7 @@
 
 - **Date:** 2026-09-08
 - **Status:** Accepted (design) for the nested **mint gate**. Tax characterisation remains a DVB hypothesis. **Amended by** [2026-09-09 project-as-contractor](2026-09-09_project-as-contractor.md): root `p` is credited to the **project entity**; euros from `P_t` land in a subpool; `p_j` splits euros, not parent `p`.
+- **Amended by** [ADR 2026-12-15 √ split](2026-12-15_split-by-square-root-of-remaining-ceiling.md): the parent admits contribution-months to the project entity's row instead of minting root `p`.
 - **Does not accept** option 1 vs 2; that remains the next pass for cash-out.
 - **Does not unpark** vintage lots. **Does not revive** cheap-share or bonding-curve shares. **Does not** attribute product revenue to projects. The 2026-09-09 amendment **does** pay the project entity from `P_t` (contractor invoice), which is not a product-line waterfall.
 - **Amends:** mint / ledger comments in [2026-09-02](2026-09-02_tax-aware-contribution-credits.md) (still proposed). Compatible with [2026-09-08 proportional burn of `p`](2026-09-08_p-burn-remaining-cap.md) on **root** `p` after it is granted.
