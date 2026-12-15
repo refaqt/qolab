@@ -2,6 +2,7 @@
 
 - **Date:** 2026-09-14
 - **Status:** Proposed (pending counsel and a DVB prefiling). Nothing accepted as the live spec by this ADR.
+- **Amended by:** [ADR 2026-12-15 one system](2026-12-15_one-time-based-system-no-royalty.md): decision point 2 no longer includes the scoped royalty; cash shares and fallback B remain.
 - **Amends:** the working conclusion of the [2026-09-10 cap-opening discussion](../log/2026-09-10_pt-distribution-and-cap-opening.md) (gated `k = 10` on effort), which becomes **fallback B**; DVB item **(p)** becomes fallback-only.
 - **Does not accept** the [scoped-royalty path](../../token-system-design/paths/scoped-royalty-cred-q/README.md) or [cash shares](../../token-system-design/paths/cash-shares-residual/README.md) as live. **Does not revive** cheap-share ([2026-09-04](2026-09-04_cheap-share-route-dead-end.md)), bonding-curve shares ([2026-09-07](2026-09-07_bonding-curve-shares-dead-end.md)), or *inbreng in nijverheid* ([2026-09-10](2026-09-10_inbreng-in-nijverheid-dead-end.md)). **Does not unpark** vintages.
 

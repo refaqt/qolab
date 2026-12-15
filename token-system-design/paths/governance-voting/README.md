@@ -25,7 +25,7 @@ Decision: [ADR 2026-09-15 votes off the reward (Proposed)](../../../docs/decisio
 
 ### 1.1 Contribution register and decay
 
-`c_i(n)` is the contribution of member `i` accepted in year `n`, on the repo's scale (`c = hours × 100`, [glossary](../../glossary.md)). The same accepted hours feed the option-2 weights `p`. Only hours accepted against a task in a project count. A yearly ceiling on hours that count for governance (parameter, default 1,800) stops padding.
+`c_i(n)` is the contribution of member `i` accepted in year `n`, in **contribution-months** (`μ = months × φ`, part-time factor `φ` ∈ {1.0, 0.75, 0.5, 0.25, 0.1}; [ADR 2026-12-15](../../../docs/decisions/2026-12-15_effort-in-contribution-months.md)). The same accepted contribution-months feed the option-2 ceiling. Only months accepted against a role or a task count. Because `φ ≤ 1`, a year counts for at most 12 contribution-months; this replaces the old ceiling of 1,800 hours.
 
 ```
 V_i(n+1) = (1 − δ) · V_i(n) + c_i(n)        δ = 0.25 at the start (GA parameter)
@@ -36,10 +36,10 @@ V_i(n+1) = (1 − δ) · V_i(n) + c_i(n)        δ = 0.25 at the start (GA param
 ### 1.2 Share entitlement
 
 ```
-N_i(n) = max( 1, ⌊ √( V_i(n) / 1000 ) ⌋ )
+N_i(n) = max( 1, ⌊ √( 15 · V_i(n) ) ⌋ )
 ```
 
-`N_i` is the number of governance shares member `i` may hold in year `n`. Each share costs €1 and is returned at €1. The square root is taken here, once, and nowhere else. The divisor 1000 is a scale parameter (`V/1000` is decayed hours divided by 10).
+`N_i` is the number of governance shares member `i` may hold in year `n`. Each share costs €1 and is returned at €1. The square root is taken here, once, and nowhere else. The factor 15 is a scale parameter. It makes one full-time month count like 150 hours on the old scale (`c = hours × 100`, divisor 1000), so the same work gives the same number of shares as before.
 
 ### 1.3 Yearly rebalance
 
@@ -71,19 +71,19 @@ The cap is the classic cooperative clause "no member votes for more than X%". Vo
 | Parameter | Start value | Set by | What it does |
 | --- | --- | --- | --- |
 | `δ` | 0.25 | GA | Yearly decay of `V` (share of `V` that drops off) |
-| divisor | 1000 | GA | Scale between `V` and share count |
+| scale factor | 15 | GA | Scale between `V` (contribution-months) and share count |
 | share price | €1 | statutes | Cash per share; also the amount returned |
-| hours ceiling | 1,800 / year | GA | Maximum hours per member that count for `V` in a year |
+| yearly ceiling | 12 contribution-months | follows from `φ ≤ 1` | Maximum that counts for `V` in a year |
 | `k` | 2 | GA | Vote cap `max(10%, k/N)` |
 | cap floor | 10% | statutes | Lower bound of the cap once membership is large |
 
-Changing `δ`, the divisor, `k`, or the cap floor needs the veto share's approval (§5.1).
+Changing `δ`, the scale factor, `k`, or the cap floor needs the veto share's approval (§5.1).
 
 ---
 
 ## 2. Worked numbers
 
-All tables use `c = hours × 100`, `δ = 0.25`, divisor 1000.
+All tables use `c = hours × 100`, `δ = 0.25`, divisor 1000. They were computed before 2026-12-15 and hold unchanged in contribution-months: 150 hours = 1 full-time month, and `√(15 · V)` in months equals `√(V / 1000)` in points.
 
 ### 2.1 Shares by hours per year
 
@@ -167,7 +167,7 @@ Because votes sit on shares, the statutory thresholds (a special majority for a 
 
 ### 4.5 The register decides entitlements — and it also feeds the fee
 
-The accepted-hours register now decides two things: the option-2 weights `p` and the share entitlement `N_i`. Whoever accepts hours controls both. Attack vectors: inflating your own hours; a group accepting each other's hours; rejecting a rival's hours; farming shares with low-value hours on padded tasks. Rules that hold with the hours approach:
+The accepted register (contribution-months since 2026-12-15) now decides two things: the option-2 ceiling, and with it each person's √ share of the pool, and the share entitlement `N_i`. Whoever accepts hours controls both. Attack vectors: inflating your own hours; a group accepting each other's hours; rejecting a rival's hours; farming shares with low-value hours on padded tasks. Rules that hold with the hours approach:
 
 - nobody accepts their own hours;
 - acceptance by consent inside the project circle, against an accepted task;
@@ -234,7 +234,7 @@ The rule from [mistake 2026-09-14](../../../docs/mistakes/2026-09-14_second-inst
 | No principal on the contributor leg (option 2 §5.2) | **No.** The €1 per share is paid-in capital returned at par, not a loan and not an accrual base. |
 | What a person may advance is never a function of hours (bond §8) | **No.** The bond stays cash-only and uncorrelated. |
 | Lenders have no GA vote (bond §5.4) | **Kept.** Only governance shares vote; the class G holder is neither a lender nor a contributor. |
-| Membership is not the allocation key of the fee (option 2 §6) | **Kept.** Share count never enters `P_t` or `p`. |
+| Membership is not the allocation key of the fee (option 2 §6) | **Kept.** Share count never enters `P_t` or the pool split. |
 
 Implied number to compute before shipping: a member at 1,000 hours a year in steady state pays €20 for 20 shares. That is a membership fee scale, not a labour price.
 
