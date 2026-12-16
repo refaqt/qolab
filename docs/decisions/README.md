@@ -10,7 +10,7 @@ Architecture Decision Records. One file per decision: `YYYY-MM-DD_topic.md`. Whi
 | 2026-09-04 | [Cheap-share route is a dead-end](2026-09-04_cheap-share-route-dead-end.md) |
 | 2026-09-04 | [Effort fee cap is not a unit price of `p`](2026-09-04_fee-cap-not-unit-price.md) |
 | 2026-09-07 | [Bonding-curve shares with cheap grant value is a dead-end](2026-09-07_bonding-curve-shares-dead-end.md) |
-| 2026-09-08 | [Proportional burn of `p` against remaining opened cap](2026-09-08_p-burn-remaining-cap.md) |
+| 2026-09-08 | [Proportional burn of `p` against remaining opened cap](2026-09-08_p-burn-remaining-cap.md) (Superseded 2026-12-15) |
 | 2026-09-08 | [Nested mint budgets for sub-projects](2026-09-08_nested-mint-budgets.md) |
 | 2026-09-09 | [Sub-project as contractor (euros in a subpool)](2026-09-09_project-as-contractor.md) |
 | 2026-09-10 | [Inbreng in nijverheid is a dead-end](2026-09-10_inbreng-in-nijverheid-dead-end.md) |
@@ -21,3 +21,8 @@ Architecture Decision Records. One file per decision: `YYYY-MM-DD_topic.md`. Whi
 | 2026-09-14 | [The investor leg is a capped participating bond, split against contributors by formula](2026-09-14_investor-leg-capped-participating-bond.md) (Proposed) |
 | 2026-09-14 | [Hardware for experiments is funded by the ordinary bond, then lent by the company](2026-09-14_hardware-via-bond-and-loan.md) (Proposed) |
 | 2026-09-15 | [Votes off the reward: √-count vote-only shares, a veto share, and an asset lock](2026-09-15_votes-off-the-reward.md) (Proposed) |
+| 2026-12-15 | [Effort is counted in months × a part-time factor, not in hours](2026-12-15_effort-in-contribution-months.md) |
+| 2026-12-15 | [Split the contributor pool by the square root of each remaining ceiling; retire `p`](2026-12-15_split-by-square-root-of-remaining-ceiling.md) |
+| 2026-12-15 | [One time-based system for everyone; the scoped royalty is not pursued](2026-12-15_one-time-based-system-no-royalty.md) |
+| 2026-12-15 | [Forbidden features for every contribution row; no internal market; no offshore wrapper](2026-12-15_forbidden-features-no-market-no-offshore.md) |
+| 2026-12-15 | [A random reviewer from the same circle per contribution, and a monthly random comparison](2026-12-15_random-reviewer-and-monthly-pairwise-check.md) (Proposed) |

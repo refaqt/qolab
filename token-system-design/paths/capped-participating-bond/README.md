@@ -113,7 +113,7 @@ P^C_t = θ(n) · P_t                P^I_t = ( 1 − θ(n) ) · P_t
 
 `P_t` keeps the waterfall it already has — `min(policy % of profit or EBITDA, optional revenue cap, cash available after reserves and mission investment)` — computed on profit **before** either leg. Both legs are deductible outflows, so no tax wedge has to be solved around and the ratio is met exactly.
 
-Each leg is then allocated as that leg already prescribes: `P^C_t` splits by `p` and clips at `rem^C` ([option-2 §4](../option-2-contingent-fee/README.md)); `P^I_t` splits across positions and clips at `rem^I`.
+Each leg is then allocated as that leg already prescribes: `P^C_t` splits by `√rem^C` per row and clips at `rem^C` (since [2026-12-15](../../../docs/decisions/2026-12-15_split-by-square-root-of-remaining-ceiling.md)) ([option-2 §4](../option-2-contingent-fee/README.md)); `P^I_t` splits across positions and clips at `rem^I`.
 
 ### 4.1 The yearly order
 

@@ -1,5 +1,7 @@
 # Proportional burn of `p` against remaining opened cap
 
+> **Superseded on 2026-12-15.** The pool is now split by the square root of each remaining ceiling, and there is no `p` to burn ([ADR √ split](../../../docs/decisions/2026-12-15_split-by-square-root-of-remaining-ceiling.md)). A paid-off row has weight `√0 = 0` by itself. This note stays as the record.
+
 **Status: accepted (design).** Tax characterisation is still a DVB hypothesis, not a ruling. Companion to the option-2 effort-cap sketch ([docs/log/2026-09-04_option-2-effort-cap.md](../../../docs/log/2026-09-04_option-2-effort-cap.md)) and the parked vintage note ([vintage-pools.md](../../parked/vintage-pools.md)). ADR: [2026-09-08](../../../docs/decisions/2026-09-08_p-burn-remaining-cap.md).
 
 **Prevention rules applied:** [do not put a euro spot price on a growing pool](../../../docs/mistakes/2026-09-03_unit-price-on-growing-pool.md); [do not treat remaining `p` as remaining euros](../../../docs/mistakes/2026-09-04_cheap-share-euro-par.md); [do not open a lifetime multiple on day one](../../../docs/mistakes/2026-09-03_immediate-multiple-gold-rush.md); [do not keep paid-off `p` as seniority on later work](../../../docs/mistakes/2026-09-08_unburned-p-after-cap.md).

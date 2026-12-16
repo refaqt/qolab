@@ -2,40 +2,45 @@
 
 Symbols and terms used across the design notes. Where two notes use the same letter for different objects, this page says so.
 
-## Ledger and mint (option 2)
+## Ledger (option 2)
+
+Since 2026-12-15 effort is counted in contribution-months and the pool is split by `√rem`; `c`, `p`, the mint curve and the burn are retired ([ADR contribution-months](../docs/decisions/2026-12-15_effort-in-contribution-months.md), [ADR √ split](../docs/decisions/2026-12-15_split-by-square-root-of-remaining-ceiling.md)). Their rows below stay for reading older notes.
 
 | Symbol | Meaning | Not |
 | --- | --- | --- |
-| hours | The one input per accepted item (role, task, project). Logged when the work is accepted. | Reconstructed years later; hardware invoices |
-| `c` | Contribution points, `c = hours × 100` for everyone. A weight scale that renames hours. | A wage; never calibrated to a market €/hour |
-| `p` | Non-transferable weights minted on the global curve `p = c0 · c^k` (early work mints more `Δp` per `Δc`). Splits `P_t`. | A euro claim; remaining `p` is not remaining euros |
-| `k` (mint) | Exponent of the mint curve (`≈ 0.737` in the 2026-09-03 sheet). | The fee-cap multiple below |
-| `f`, `E` | Documented effort: hours × **frozen contractor band**, or a quoted effort in the annex. The invoice **ceiling** at cash-out. | An unissued invoice; “fees he would normally have invoiced”; the letter `f` is **not** fees paid |
+| `μ` (contribution-months) | `months × φ`, accepted per quarter; a one-off task gets an agreed size in months. The one input per person. | Hours; a size derived from euros |
+| `φ` (part-time factor) | 1.0 / 0.75 / 0.5 / 0.25 / 0.1, declared per quarter, accepted by a circle without the contributor. | A precise hour count |
+| monthly band | A rate-card line per full-time month, frozen at join / accept. | A live market rate |
+| hours | **Retired 2026-12-15** as the input. Was the one input per accepted item. | |
+| `c` | **Retired 2026-12-15.** Was contribution points, `c = hours × 100`. The governance leg now uses contribution-months. | A wage |
+| `p` | **Retired 2026-12-15.** Was non-transferable weights minted on `p = c0 · c^k` that split `P_t`. | A euro claim |
+| `k` (mint) | **Retired 2026-12-15** with the mint curve. | The fee-cap multiple below |
+| `f`, `E` | Documented effort: accepted contribution-months × the **frozen monthly band**. The base of the invoice **ceiling** at cash-out. (Before 2026-12-15: hours × an hourly band.) | An unissued invoice; “fees he would normally have invoiced”; the letter `f` is **not** fees paid |
 | `e_i(n)`, `E_i(n)` | Documented effort accepted in year `n` (a flow), and its cumulative total. | A payment |
 | `a_i(n)`, `A_i(n)` | Allocation in vintage `n` (= `alloc_i`, counted whether or not invoiced) and its cumulative total. | Cash only; a forfeited slice counts too |
 | `U_i(n)` | **Unrecovered effort:** `max(0, E_i(n−1) − A_i(n))`. The part of the documented work that is still at risk. The base the opening multiplies. | A principal; a debt |
 | `O_i(n)` | Accumulated opening: `min(O_i(n−1) + r · U_i(n), (k−1) · E_i(n))`. | Accrued interest |
-| band | A rate-card line (junior / senior / specialist €/h, or a project rate) frozen at join / accept. | A live market rate |
+| band | A rate-card line (junior / senior / specialist, or a project rate) frozen at join / accept; since 2026-12-15 stated per full-time month. | A live market rate |
 | lot `L` | **Retired for option 2** since [ADR 2026-09-14 one-row cap](../docs/decisions/2026-09-14_simplified-cap-one-row.md). The cap is one row per contributor. The term survives only in the [parked vintage note](parked/vintage-pools.md). | The live option-2 cap |
-| `p_j`, `c_j`, `f_j` | Local ledger of sub-project `j`. `p_j` splits **euros** in `j`’s subpool; `f_j` is the project entity’s ceiling at the project band. | A claim on parent `P_t` |
-| `A_{t,j}`, `B_{t,j}` | Points admitted / mint budget the parent spends on project `j` per period. | A euro valuation of the project |
+| `f_j` | The project entity's row: admitted contribution-months × the project band. Inside the project the subpool is split by `√` of each person's remaining project ceiling. (`p_j`, `c_j` retired 2026-12-15.) | A claim of the project's people on parent `P_t` |
+| `A_{t,j}`, `B_{t,j}` | Contribution-months the parent admits to project `j`'s row per period (was: points / mint budget). | A euro valuation of the project |
 
 ## Pool and payout (option 2)
 
 | Symbol | Meaning |
 | --- | --- |
-| `P_t` | This year’s budget: `min(policy % of profit or EBITDA, optional revenue cap, cash after reserves)`. A **flow**, set under bound discretion. May be zero. Where an investor leg exists it is **split first** into `P^C_t` and `P^I_t` by `θ`, and only `P^C_t` is divided by `p`. |
+| `P_t` | This year’s budget: `min(policy % of profit or EBITDA, optional revenue cap, cash after reserves)`. A **flow**, set under bound discretion. May be zero. Where an investor leg exists it is **split first** into `P^C_t` and `P^I_t` by `θ`, and only `P^C_t` is split by `√rem`. |
 | vintage | The year-`t` pool and its one split / invoice round. |
-| `gross_i` | `P^C_t · p_i / Σ p` (`P_t · p_i / Σ p` where there is no investor leg). |
+| `gross_i` | `P^C_t · √rem_i / Σ √rem` over rows with `rem > 0`; what a row cannot absorb is split again by the same rule (`P_t` where there is no investor leg). |
 | `rem_i` | Remaining **opened** cap before this vintage’s allocation: `max(0, cap_i − A_i)`. The one number a contributor needs. |
 | `alloc_i` | `min(gross_i, max(0, rem_i))`. Assigned whether or not invoiced. Uninvoiced slices forfeit to operating reserves. |
 | opened cap | `cap_i(n) = E_i(n) + O_i(n)`, one row per contributor. Work opens only after it has survived one full vintage unpaid; opening stops on its own when `U = 0`; `cap ≤ k · E` for life. |
-| `k` (cap) | Lifetime multiple lid on the row, GA/board policy. Under the [two-bases ADR](../docs/decisions/2026-09-14_two-bases-10x-off-effort.md) the default for time-based work is at or near 1×. Not a return. Without it the ceiling is unbounded and `p` never retires. |
+| `k` (cap) | Lifetime multiple lid on the row, GA/board policy. Under the [two-bases ADR](../docs/decisions/2026-09-14_two-bases-10x-off-effort.md) the default for time-based work is at or near 1×. Not a return. Without it the ceiling is unbounded. |
 | `r` | Cap-opening parameter per unpaid year. It multiplies **unrecovered effort** `U`, never a balance: `O += r · U`, linear, not compound. Not interest, not a yield, never published as one — the argument is in the [spec §5.2](paths/option-2-contingent-fee/README.md). |
-| burn | `p_i ← p_i · (rem_i − alloc_i) / rem_i`; `rem_i = 0 ⇒ p_i = 0`. Amortizes weight as the ceiling is consumed. |
+| burn | **Retired 2026-12-15.** Was `p_i ← p_i · (rem_i − alloc_i) / rem_i`. A paid-off row now has weight `√0 = 0` by itself. |
 | freeze | Opening stops because `U = 0`, not because a separate rule fired. Not “only 1× ever”; not forfeiture of opened headroom. |
 | sunset `T` | Optional bound on **duration**: after `T` years the opening stops (`O` frozen) while `rem` stays invoiceable. Under one row there is no lot to lapse. The lid `k` bounds the amount. DVB **(g)**. |
-| default-in | Everyone eligible is allocated; opting out forfeits the slice and still haircuts `p`. |
+| default-in | Everyone eligible is allocated; opting out forfeits the slice, which still counts against the row. |
 
 ## Investor leg (capped participating bond)
 
