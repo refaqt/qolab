@@ -1,0 +1,167 @@
+<!--
+SPDX-FileCopyrightText: 2025-2026 Refaqt (BE 0804.145.539) and contributors
+SPDX-License-Identifier: LicenseRef-Proprietary
+-->
+
+# Pool-price token — can the rise in price be booked as a debt, so the pool is not profit? (review)
+
+**Status: review, 2026-12-16.** A second, deeper check of one question in the [pool-price token](README.md) note: "If the CV books the rising token value as a debt, is the money in the pool still profit?" It is design input for the accountant and counsel. It is not a ruling and not advice that the founder can act on alone.
+
+**Prevention rules applied:** [art. 53, 10° for the excess test](../../../docs/mistakes/2026-09-14_wrong-article-for-excess-test.md); [name the income category before the timing rule](../../../docs/mistakes/2026-12-16_wage-timing-test-applied-to-self-employed.md) (§5); [a board-decided pool is a profit participation](../../../docs/mistakes/2026-12-16_board-decided-pool-is-a-profit-participation.md) (written with this review).
+
+---
+
+## 1. Short answer
+
+1. **Yes, the CV must show what it owes the holders as a debt.** Once money is in the pool and holders can sell tokens back at any time, the CV owes them the whole pool. The accounts must show that.
+2. **No, that does not make the pool money untaxed.** A debt is not the same as a cost. In Belgian accounts a debt can come from two places:
+   - from a **cost** (it lowers the profit), or
+   - from a **share-out of profit** (*resultaatverwerking*; the profit was made first and is then given away). A dividend the members have voted is also a debt.
+   Only the first lowers the taxable profit. So the question is not "is it a debt?" but "is the top-up a cost or a share-out of profit?".
+3. **As designed, the top-up is most likely a share-out of profit.** The board decides each year how much profit goes into the pool. The Belgian accounting standards body (CBN/CNC) wrote in its draft advice of 20 May 2026 that a profit share is a distribution, not pay, when its grant depends on the profit **and on the company's choice of how much profit to share out** (§3). That is exactly how the pool is fed.
+4. **Then the CV pays company tax on the pool money.** The tax code turns a share-out of profit into a cost for **directors only** (art. 195 §1 WIB 92). For employees' profit shares under the 2001 law it says the opposite: not deductible (art. 198 WIB 92). There is no rule that makes a contributor's profit share a cost.
+5. **There is no separate "rise in price" to book.** The price is pool ÷ tokens. It rises only when money goes into the pool, and it falls when new tokens are granted. Booking the rise as a debt is the same as booking each top-up as a debt. New tokens do not add to the CV's debt at all (§4).
+6. **The worst case is tax twice, and it is realistic.** If the tax office refuses the deduction at the CV, but the contributor has already declared the money as their professional income, the same euro is taxed at the CV and again at the contributor (§6).
+7. **The cost reading can be made much stronger, but only by changing the design** (§7): the amount must be fixed by a formula in each contributor's agreement at the time of the work, which the board only applies; ideally a share of revenue, not of profit; and paid to the person for their own work, not as one price for every token. That moves the design back toward [option 2](../option-2-contingent-fee/README.md).
+
+## 2. Two kinds of debt in Belgian accounts
+
+The CV's accounts have two places where an amount owed to holders can start:
+
+| Where it starts | Booking | Effect on accounting profit | Examples |
+| --- | --- | --- | --- |
+| A cost (class 6 of the chart of accounts) | cost → debt | lower | supplier invoice, wages, a fee whose amount a contract fixes, a bonus that depends on profit but is pay |
+| A share-out of profit (codes 694–697 in the profit-appropriation part) | appropriation → debt (code 47, debts from the appropriation of the result) | none: the profit stays the same; part of it is given away | dividend (694), directors' profit share or *tantièmes* (695), employees' profit share (696), other people with a right to profit (697) |
+
+The CBN draft shows the dividend booking: "694 Vergoeding van de inbreng aan 471 Dividenden over het boekjaar". So "the tokens are a debt" is true in both rows. It answers nothing about tax. The account codes must be confirmed by the accountant.
+
+The founder's bookkeeping in the [path note §3.1](README.md#31-at-the-cv) assumes the first row: "cost +X". The rest of this review asks whether that is allowed.
+
+## 3. The test: pay, or a share of profit?
+
+### 3.1 What the accounting standards body says
+
+The CBN draft advice of 20 May 2026 on distributions in the BV and the CV (third public consultation; earlier drafts 2020 and 2024) says in §6:
+
+> "Daarnaast zijn de uitkeringstesten ook van toepassing bij de uitkeringen aan anderen dan aandeelhouders of bestuurders, wat m.n. het geval kan zijn bij de conventionele, dan wel statutaire, toekenning van winstdeelnemingen of -premies aan het personeel van de vennootschap. Van belang hierbij is dat de (variabele) verloning van het personeel niet onderhevig is aan de uitkeringstesten. Dit is echter wel het geval bij de eigenlijke winstdeelnemingen, waarvan de toekenning niet alleen in functie staat van de behaalde winsten, maar ook van de winstbestemmingspolitiek van de vennootschap."
+
+In plain words:
+
+- **Variable pay** is a cost, even when it goes up and down with the profit.
+- **A real profit share** (*eigenlijke winstdeelneming*) is a distribution. Its sign: the amount depends on the profit **and** on the company's choice of how much profit to share out (*winstbestemmingspolitiek*).
+- The CBN writes this for payments "aan anderen dan aandeelhouders of bestuurders" (to people who are neither members nor directors). It names staff as the main example ("m.n.", in particular); the wording itself is wider.
+
+The draft is not final. But it rests on older company-law writing (R. Tas, 2003, cited in the draft) and on the structure of the law itself: the section of the Companies Code (WVV) on distribution tests is called "Uitkeringen aan de aandeelhouders en tantièmes" (art. 6:114–6:117 for the CV).
+
+### 3.2 The pool-price token against that test
+
+| Feature of the design | Points to |
+| --- | --- |
+| The board decides each year how much profit goes into the pool, after a solvency check ([path note §10](README.md#10-what-would-make-it-workable)) | **share of profit**: the amount depends on the board's choice of how much profit to share out |
+| One price per token, the same for every token, whoever did the work and when | **share of profit**: a return on something held, not pay for one person's work |
+| The price rises with profit made after the work was done | **share of profit** |
+| The holders are also members of the CV (governance shares follow contribution) | **share of profit**, weakly; the pool rules must never refer to membership |
+| Tokens only for accepted, documented work; non-transferable; never for directors or employees; the contributor invoices | **pay**: helps, but does not change the source of the amount |
+
+Four features point to a share of profit; one points to pay. The deciding one is the first: as long as the board chooses the size of the pool from the profit, the top-up is a profit share in the CBN's sense.
+
+### 3.3 What the tax code does with a profit share
+
+Belgian taxable profit starts from the accounts: "De belastbare winst wordt […] vastgesteld overeenkomstig de Belgische wetgeving met betrekking tot de boekhoudkundige verplichtingen van ondernemingen" (art. 24 WIB 92, applied to companies by art. 183). Companies are taxed on "het totale bedrag van de winst, uitgekeerde dividenden inbegrepen" (art. 185 §1). So a share-out of profit stays in the taxable profit, unless a rule of the tax code says otherwise.
+
+The code has such rules for two groups, and they point in opposite directions:
+
+| Group | Rule | Result |
+| --- | --- | --- |
+| Directors (*bedrijfsleiders*) | Art. 195 §1: "Bedrijfsleiders worden voor de toepassing van de bepalingen inzake beroepskosten met werknemers gelijkgesteld en hun bezoldigingen […] worden als beroepskosten aangemerkt." | A director's profit share (*tantième*) is booked as a share-out of profit, but is deductible. Courts still test it against art. 49 (the conditions for deduction) and art. 344 §1 (the anti-abuse rule) ([KBC](https://www.kbc.be/private-banking/nl/nieuws/ondernemen/aftrekbaarheid-kosten-managementdiensten.html); [Jubel](https://www.jubel.be/tantieme-niet-steeds-aftrekbaar-als-beroepskost)). |
+| Employees, under the law of 22 May 2001 | Art. 198 lists among non-deductible items "de deelnames in het kapitaal of in de winst […] overeenkomstig de bepalingen van de wet van 22 mei 2001" (point 12° in the version read; check the current number). | Not deductible. |
+| Outside contributors | No rule. | The general rule applies: a share-out of profit is not a cost. |
+
+Directors and employees never get tokens (founder decision of 2026-12-16), so the director rule cannot help. A contributor's profit share has no rule of its own, so it follows the accounts.
+
+### 3.4 Is it then also a dividend for the holder?
+
+That is a second, separate question. Art. 18, 1° WIB 92 makes a payment a dividend if it is a benefit granted "aan aandelen en winstbewijzen hoe ook genaamd, uit welken hoofde en op welke wijze ook verkregen". A token issued by the CV, entered in the CV's register, with the same right to the pool for every unit, is close to a profit certificate (*winstbewijs*) in company law. The CV may issue such securities. If it is one:
+
+- the payment is a dividend: 30% withholding tax at payment (rate to be confirmed), and
+- the sale back to the CV does not change that: art. 18, 1° covers income "op welke wijze ook verkregen". Art. 186 (a buyback of own shares above paid-in capital is a dividend) names only shares, but shows the same logic.
+
+If it is **not** a profit certificate, the payment is professional income of the contributor (§5), and the CV still cannot deduct it (§3.3). That is the case of §6, tax twice.
+
+## 4. The rise in price, step by step
+
+The price is `v = pool ÷ tokens`. Three events change the pool or the tokens:
+
+| Event | Pool | Tokens | Price | CV's total debt to holders |
+| --- | --- | --- | --- | --- |
+| Top-up of `X` | +X | same | up | **+X** |
+| New grant of 100 tokens for a month of work | same | +100 | down | **same** |
+| Redemption of `n` tokens | −n·v | −n | same | −n·v (cash paid) |
+
+What follows:
+
+1. **Only the top-up increases the debt.** "Booking the rise in price as a debt" is booking each top-up. There is nothing else to book.
+2. **The token part of new pay costs the CV nothing.** When `v > 0`, a new grant gives the new holder a claim of `100 · v`, and takes the same amount from all earlier holders, because their price falls. The CV's total debt does not move. The contributor invoices `100 · v` at grant (founder decision), but the CV has no matching new debt. If the CV books that invoice as a cost and a new debt, its accounts show more debt than it owes. The honest booking is the cost, a debt to the new holder, and an equal gain on the debt to the old holders: zero in profit. So **only the top-ups and the cash part of the pay can ever be deducted**, never the token part.
+3. **The top-up pays every token alike.** A euro put in the pool in year 10 raises the claim of a token from year 1 exactly as much as one from year 9. That is how a share of profit works. It is the main fact the tax office would use.
+4. **The CV cannot revalue the debt upward on its own.** The debt follows the pool. There is no market price to book and no gain to defer.
+
+## 5. The holder side: one reading must hold at both ends
+
+The [path note §3.2](README.md#32-at-the-holders-taxed-once-when-they-collect) says a contributor's BV is "probably" taxed only when it sells tokens back, because a rise in value of an asset is taxed only when it is realised or booked (art. 24, 2°). That does not fit the reading the CV needs.
+
+- **The CV can deduct only if the top-up is pay for the contributor's services** (§3).
+- **If it is pay for services, the contributor's BV earns it when its claim becomes certain and fixed.** Company profit follows the rule of "het bestaan van een zekere en vaststaande schuldvordering" (parliamentary question 853, answered 27 February 2026, quoted in [path note §12](README.md#12-rules-quoted-checked-2026-12-16)). Once the board has put money in the pool and the holder can claim it at any time, the claim is certain and fixed. So the BV is taxed **at the top-up**, not at the sale.
+- **The deferral works only if the rise is a gain on an asset the BV holds.** But a gain on an asset held is a return on capital, not pay. Then the CV cannot deduct it.
+
+So the two ends cannot both win. In the reading where the CV deducts, a holder BV is taxed in the same year. In the reading where the holder BV defers, the CV does not deduct.
+
+**Self-employed natural person.** The income category is *baten* (art. 27 WIB 92). Its timing rule is the cash rule: "De baten blijven dus belastbaar op het ogenblik van hun inning" (same parliamentary answer). So a self-employed holder is taxed when they sell tokens back, as the path note says. One point for the accountant: whether an amount that the holder can collect at any moment, but leaves in the pool, still counts as not yet collected. No Belgian source on this for *baten* was found in this session; do not assume either way.
+
+## 6. The outcomes side by side
+
+Rough totals come from [analysis §4](../../analysis/belgian-tax-and-company-law.md#4-option-1-vs-option-2--tax-burden); all rates must be checked by the accountant.
+
+| Outcome | At the CV | At a self-employed holder | Total, roughly |
+| --- | --- | --- | --- |
+| A. Pay (the founder's hope) | deducts the top-up when booked | professional income when collected | ~63% (only at the holder, later) |
+| B. Profit share and profit certificate (dividend) | no deduction: company tax | 30% withholding at payment, final | ~44% |
+| C. Profit share, not a profit certificate | no deduction: company tax | professional income when collected | company tax **plus** ~63% on the same money |
+| D. Pay, but part too high (art. 53, 10°) | the part that is unreasonably high is added back | full professional income | A plus company tax on the excess |
+
+Outcome C is the trap. It happens when the CV books the top-up as a cost, the contributor declares it as fees, and the tax office later moves it below the line at the CV. Nothing in the law corrects the contributor's side automatically. [Option 2's disallowance clause](../option-2-contingent-fee/annex-terms.md) puts that cost on the pool; it would do the same here.
+
+## 7. What would make the cost reading strong
+
+In order of effect. Each item needs a decision by the founder, and items 1 and 2 need an ADR.
+
+1. **Fix the amount in the contract, not by the board.** Each contributor agreement, signed before the work, states the formula that feeds the pool. The board applies it and has no choice about the size. A limit for cash and solvency is fine if it is part of the formula (for example "never more than the cash above a reserve of N months of costs"), not a yearly choice. This is the line between variable pay and a profit share in the CBN draft.
+2. **Use a share of revenue, not of profit.** A fixed share of invoiced revenue, added to the pool when the CV invoices, is variable pay or a royalty-like fee, not a share of profit. Trade-off: the CV then pays in a loss year too, so the cash limit of item 1 matters. This also changes the rule that the board decides each year ([forbidden feature 5](../../README.md#forbidden-features-every-contribution-row) still holds: nothing is owed before money enters the pool).
+3. **Pay each person for their own work, not one price for every token.** A payout tied to the contributor's own documented work, with their own ceiling, is pay. One price for all tokens is the shape of a profit certificate. This is what option 2's one-row ceiling does.
+4. **Keep membership out of the pool rules.** Contributors may hold governance shares, but the pool rules must never refer to being a member.
+5. **Keep what is already decided:** non-transferable; never for directors or employees; the contributor invoices.
+6. **Ask the advance ruling the right question.** Not "is it a debt?" but "is a contingent fee, fixed by a formula in each contributor agreement and fed from a share of revenue, a cost (art. 49) and not a distribution (art. 185, art. 18)?".
+
+If items 1–3 are done, what is left of the pool-price token is a contractual contingent fee per person with a pool fed by formula, plus a right to collect at any time. That is option 2 with a redemption window. The features that make the pool-price token different (one visible price, the same for every token) are the features that make the pool look like a share of profit.
+
+**Mission note.** The founder's question was framed as "so this revenue does not count as profit". A design whose story is a tax result fails the [mission rule](../../../docs/mission.md), and the anti-abuse rule (art. 344 §1) looks for the same thing. The pool must be explained as the way contributors are paid for risky early work. The tax result follows from that, or it does not.
+
+## 8. The same question for option 2
+
+Option 2 feeds its yearly pool `P_t` with "policy % of profit or EBITDA", capped by cash, and the annex says the board "shall" open the pool unless solvency forbids ([annex clause 6](../option-2-contingent-fee/annex-terms.md)). That is closer to a fixed formula than the pool-price token. But annex clause 8b says "the board decides how much is distributed". Under the CBN test, that sentence points to a profit share. The accountant should read option 2 against §3 too. The fix is the same as item 1 above.
+
+## 9. Questions for the accountant and counsel
+
+1. Under Belgian accounting rules, and the CBN draft of 20 May 2026, is a pool top-up that the board chooses each year from the profit a cost or an appropriation (code 697)? Does the answer change if the formula is fixed in each contributor agreement and the board has no choice?
+2. Is a share of revenue, fixed by contract and paid into a pool that holders can claim at any time, variable pay (a cost) in the CBN's sense?
+3. Is a registered, non-transferable token with an equal right per unit to a pool fed from profit a profit certificate (*winstbewijs*) under the WVV and art. 18, 1° WIB 92?
+4. If the top-up is an appropriation but the token is not a profit certificate, how is the contributor's income taxed, and is there any relief against outcome C (§6)?
+5. In the reading where the CV deducts, is a holder BV taxed at the top-up (certain and fixed claim) rather than at the sale (§5)?
+6. For a self-employed holder, does an amount that can be collected at any moment, but is left in the pool, count as collected (*geïnd*) under art. 27?
+7. Do the distribution tests (net-asset test and liquidity test, art. 6:115–6:116 WVV) apply to each top-up, and who must decide it (general meeting, or the board with a power in the articles)?
+
+## Sources (checked 2026-12-16)
+
+- CBN/CNC, draft advice 2026/XX "Winstuitkering: de uitkeringstesten voor de BV en CV", draft of 20 May 2026, §5–7 and §21: [PDF](https://www.cnc-cbn.be/sites/default/files/2026/draft/Winstuitkering_ED.pdf).
+- WIB 92, art. 18, 186, 195 and 198: consolidated text on [Codex Vlaanderen](https://codex.vlaanderen.be/PrintDocument.ashx?id=1015331). The version served there is older (it still refers to the old Companies Code); the wording of art. 18, 1° and art. 186 matches the FisconetPlus text quoted in [path note §12](README.md#12-rules-quoted-checked-2026-12-16). The current numbering of the art. 198 point must be checked.
+- Art. 24, 27, 49, 185 and parliamentary question 853: quoted with links in [path note §12](README.md#12-rules-quoted-checked-2026-12-16).
+- Tantièmes booked as a share-out of profit but deductible under art. 195 §1, and still tested against art. 49 and art. 344 §1: [KBC Private Banking](https://www.kbc.be/private-banking/nl/nieuws/ondernemen/aftrekbaarheid-kosten-managementdiensten.html); [Jubel, 20 September 2018](https://www.jubel.be/tantieme-niet-steeds-aftrekbaar-als-beroepskost); [Jubel, points of attention](https://www.jubel.be/aandachtspunten-bij-het-toekennen-van-tantiemes/).
