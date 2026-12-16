@@ -25,6 +25,13 @@ Working notes: [2026-12-16 log](../../../docs/log/2026-12-16_pool-price-token.md
 8. Once there is money in the pool, contributors are paid **partly in cash** (to cover VAT and tax) and **partly in tokens**.
 9. Tokens can also **pay Refaqt for services**, at their euro value.
 
+**Founder decisions, second round (2026-12-16):**
+
+- Tokens are **not transferable**, not even between members (§8).
+- Tokens go **only to self-employed contributors or their own companies**. They are **never** for directors or employees of the CV, nor for their companies. Directors and employees are paid in euros.
+- A contributor **invoices the tokens when they receive them**, and **invoices the CV again when they sell** tokens back.
+- It is accepted that a contributor pays tax when they sell tokens back to the CV.
+
 **Reading of the cap used here.** €100 is a reference value per token. With 100 tokens per month, that is **€10,000 per full-time month**. The cap keeps `v ≤ €2,000` (20 × €100) while all tokens are with contributors. Money above the cap stays with the CV as ordinary profit. If a different reading was meant, §5 and §6 change in scale, not in shape. **The cap does not set the price.** The price is always the money actually in the pool ÷ tokens; the cap only limits how much money may be in the pool. The concern in §9 is different: writing the cap as 20 × €100 puts a reference value per token (so per month of work) and a multiple into the rules.
 
 ## 2. Short answers
@@ -33,7 +40,10 @@ Working notes: [2026-12-16 log](../../../docs/log/2026-12-16_pool-price-token.md
 | --- | --- |
 | The pool is not profit, so no tax is paid. | **Not at the CV, if the money is a cost for services; but it is taxed once, at the holders, when they collect.** If the token instead counts as a profit right (*winstbewijs hoe ook genaamd*, art. 18), the money is a dividend: the CV pays company tax on it (art. 185 §1) and 30% withholding when it pays. Which reading applies is the one question that decides the design (§3.1). For a natural person the tax at collection is professional income (~63% with social contributions), more than a profit tax plus a dividend (~44%) (§3.2). |
 | The CV can deduct the money it puts in the pool. | **Possible, not certain.** Only if the payment is a cost for services and not a share of profit, and only up to what is not unreasonably high (art. 49 and art. 53, 10° WIB 92). A share of profit, paid per unit and readable as a profit right, is a dividend: not deductible, 30% withholding (§3.1). |
-| Holders pay tax only when they sell. | **Yes for a self-employed natural person** (cash basis: taxed when the money is collected, art. 27 and the minister's answer of 27 February 2026), **and probably for a contributor BV** (a rise in value is taxed when realised or booked, art. 24, and booking it is not allowed). Two limits: tokens received when `v > 0` are a benefit in kind, taxed at receipt at their value (art. 27, 2°); for employees and directors the rule is "paid or granted" (art. 31, 32), so earlier tax stays a risk for them. *Corrected 2026-12-16: an earlier version said "probably not" for everyone* (§3.2). |
+| Holders pay tax only when they sell. | **Yes for a self-employed natural person** (cash basis: taxed when the money is collected, art. 27 and the minister's answer of 27 February 2026), **and probably for a contributor BV** (a rise in value is taxed when realised or booked, art. 24, and booking it is not allowed). One limit: tokens received when `v > 0` are taxed at receipt at their value (art. 27, 2°), which the invoice at grant already covers. The "granted" rule for employees and directors (art. 31, 32) does not matter, because they never get tokens. *Corrected 2026-12-16: an earlier version said "probably not" for everyone* (§3.2). |
+| The debt is certain for the CV, so it is a cost. | **Certain, yes; a cost, not yet proven.** Certainty only decides **when** the CV may deduct (art. 49). Whether it may deduct at all depends on whether the payment is pay for work or a share of profit (art. 185, art. 18). Selling back an asset does not avoid art. 18, 1°: it covers profit rights "hoe ook genaamd, uit welken hoofde en op welke wijze ook verkregen" (§3.1). |
+| A BV would be better than a CV. | **No difference for tax.** Art. 18, 49, 53 and 185 apply to every company. Keep the CV (§3.1). |
+| Do we need MiCA or FSMA approval? | **Probably not, if tokens stay non-transferable and are only given for work.** It is mainly a commercial contract plus token rules, an accounting policy and a VAT procedure. Counsel must confirm the investment-instrument point (§13). |
 | Tokens are booked as a debt ("vorderingen en schulden", BDO). | **Partly still true.** The 2019 BDO article was an opinion on a draft. The later CBN advice 2021/16 (6 December 2021) confirms the **holder** side: crypto used as payment goes under *other receivables*, write-downs when the value falls, **no** revaluation gains. Neither covers an issuer whose own token is redeemable for a share of a pool. Under general rules a duty to buy back for cash at a known amount is a debt of the CV (§4). |
 | The price only goes up with revenue. | **No.** Every new month of work adds 100 tokens without money and **lowers** `v`. Over time `v` moves toward **profit put in the pool per month ÷ tokens issued per month** (§5). |
 | The cap sets the price. | **No.** The price is money in the pool ÷ tokens. The cap only limits the pool (§1, §9). |
@@ -63,6 +73,14 @@ So taxable profit falls by `X` **if the cost `X` is deductible**. Three tests de
    - The holders are members of the CV, and the allocation follows units, not this year's work.
 3. **Size (art. 53, 10° WIB 92).** Even as a fee, the part that is unreasonably above professional needs is not deductible. With a published reference of €10,000 per full-time month, the administration can compare every payout with it. A payout near 20× of that needs a strong risk file ([2026-12-15 log, part 2](../../../docs/log/2026-12-15_months-sqrt-split-and-risk-in-the-rising-ceiling.md)).
 
+**The founder's arguments, tested (2026-12-16).**
+
+- *"The tokens are certain and fixed debts, because the CV cannot refuse to pay on a sale."* Agreed: once the board puts money in the pool and cannot take it back, the CV's debt is "zeker en vaststaand" in the sense of art. 49, so the timing part of the test is met. The uncertainty for the contributor (no revenue, no pool, no payment) sits **before** that moment and does not change it. But art. 49 first asks whether the cost was made "om de belastbare inkomsten te verkrijgen of te behouden". Certainty does not answer the question that decides the design: is it pay for work, or a share of profit?
+- *"It is not a profit certificate: a profit certificate pays dividends without end; here you sell an asset, and only that way do you get money."* Art. 18, 1° does not look at the form. It covers "aandelen en winstbewijzen hoe ook genaamd, uit welken hoofde en op welke wijze ook verkregen": whatever the name, and however the money is received. A right that pays once, through a sale back to the issuer, can still be a profit right. The law already treats a company buying back its own shares above paid-in capital as paying a dividend (art. 186). That article names only shares, so it does not apply to tokens directly, but it shows that "sold back to the company" is not a safe form.
+- **What helps the fee reading:** each token is issued only for accepted, documented work; it is non-transferable, so only the person who did the work is ever paid; the contributor invoices, at grant and at sale; tokens never go to directors or employees, or to members because they are members; and the pool is capped by reference to the work. **What still hurts it:** the amount per token rises with profit made after the work was done, and is the same for every token, whoever did the work. That is the shape of a return on something owned. Only an advance ruling (§13) can settle this.
+- *"A BV would be better than a CV."* For this question the company form does not matter: art. 18, 49, 53 and 185 apply to every company. The CV fits the [mission](../../../docs/mission.md) and the governance designs. There is no tax reason to switch.
+- *"If the chance of cash is low, the amount is not unreasonably high; over the years the real multiple will show it."* This is the right defence under art. 53, 10°, and the text helps: only the part "in zover" it is unreasonable can be refused, not the whole cost. Two cautions. First, the CV deducts when it fills the pool, which is when the money is already there; so the file must show that the payment is the deferred price agreed at grant, when the chance was low, not a new decision to pay. Second, the evidence must be kept from the start: a short risk note per year (forecast, chance of revenue, what the contributor gave up), and a running record of what **all** contributors were paid against their work, including those who got nothing. This is the [risk file](../../../docs/log/2026-12-15_months-sqrt-split-and-risk-in-the-rising-ceiling.md) of option 2, applied here.
+
 **Mission note.** If *all* profit goes into the pool until the cap, the CV keeps nothing to invest in its [mission](../../../docs/mission.md) until `v` reaches €2,000. The pool money must also stay in cash, because holders can claim it at any time. Feed the pool with a share of profit set by the board each year (as `P_t` does today), not with all revenue.
 
 ### 3.2 At the holders: taxed once, when they collect
@@ -73,7 +91,7 @@ If the CV deducts the money as a cost, the holders must declare it as income. Th
 | --- | --- | --- |
 | Natural person, self-employed | **When the money is collected.** Self-employed income (*baten*, art. 27) consists of "de ontvangsten" (receipts). The parliamentary question answered on 27 February 2026 restates the earlier ministerial answers: *baten* follow the cash rule, "De baten blijven dus belastbaar op het ogenblik van hun inning". So a rise in `v` is not taxed until the holder sells tokens back. At that moment the cash is professional income (art. 27, 1°; after the person stops working, art. 28, 2°), not a private capital gain. Tokens received while `v > 0` are a benefit in kind at receipt (art. 27, 2°). | ~63% (income tax + social contributions) |
 | Contributor's own company (BV) | **Probably at redemption.** Company profit follows the accounts (art. 24, last paragraphs). A rise in value of an asset is taxed only "wanneer de desbetreffende meerwaarden … zijn verwezenlijkt of in de boekhouding of jaarrekening zijn uitgedrukt" (art. 24, 2°), and accounting does not allow booking a revaluation of a receivable (CBN 2021/16). Open point: company profit also follows "het bestaan van een zekere en vaststaande schuldvordering" (same parliamentary answer). The accountant must say whether a claim the CV must pay on demand, whose amount rises with the pool, is such a receivable before redemption. | ~34% (company tax, then ≈18% on extraction) |
-| Employee or director of the CV | Pay is taxed when "verleend of toegekend" (art. 32) or "verkregen" (art. 31). A token they can redeem at any time could count as granted when the pool rises. | Wage taxes |
+| Employee or director of the CV | **Not used:** tokens are never for directors or employees, nor for their companies (founder decision). For reference: their pay is taxed when "verleend of toegekend" (art. 32) or "verkregen" (art. 31). | — |
 | For comparison: CV pays profit tax and a dividend | When the dividend is paid | ~44% |
 
 So, in the fee reading, the pool is taxed **once, later**: the CV deducts when it books the debt, and the holder pays when they sell. For a natural person that one tax is higher than a profit tax plus a dividend.
@@ -84,7 +102,9 @@ The CV deducts when the debt is "zeker en vaststaand" and booked (art. 49). A se
 
 ### 3.4 VAT
 
-A contributor who invoices services and is paid in cash plus tokens owes VAT on the **whole value**: cash plus the token value at the moment of the supply or payment. At `v = 0` the token part has no value; when a token later pays out, VAT may be due on that payment, in the year it is paid. The contributor must pay that VAT to the state in cash, so the CV must pay at least the VAT in cash. The CV can usually deduct it again if all its own sales are taxed.
+A contributor who invoices services and is paid in cash plus tokens owes VAT on the **whole value**: cash plus the token value at the moment of the supply or payment. At `v = 0` the token part has no value; when a token later pays out, VAT may be due on that payment, in the year it is paid.
+
+The founder's plan is two invoices: one at grant (cash plus the token value at grant) and one at sale. The second invoice must not charge VAT again on the value already invoiced at grant. One way: the sale invoice covers only the amount above the value already invoiced. Whether the part above that is extra pay for the earlier work (VAT due), or the sale of a claim (possibly exempt), is a question for the accountant (§11, Q5). The contributor must pay that VAT to the state in cash, so the CV must pay at least the VAT in cash. The CV can usually deduct it again if all its own sales are taxed.
 
 ## 4. Accounting: the BDO document, then and now
 
@@ -180,19 +200,21 @@ The ADR allows it. This path does not need it:
 ## 10. What would make it workable
 
 1. **Feed the pool by board decision**, with a share of profit after a solvency check, not with all revenue. This keeps money for the mission and fits forbidden feature 5.
-2. **Keep tokens non-transferable** (§8).
+2. **Keep tokens non-transferable** (§8). *Decided 2026-12-16.*
 3. **Do not publish the €100 reference or the 20×.** Express the cap in a way that does not state euros per month.
-4. **Match the timing:** the CV deducts when the holder is taxed. Ask the accountant whether a rise in `v` is income for the holder at once; if yes, the cash part must cover it every year.
+4. **Timing:** the CV deducts when it fills the pool; a self-employed holder is taxed when they sell (§3.2, §3.3). The gap is legal, but the administration will look at it. Keep the risk file from the start (§3.1).
 5. **Let the board set the cash-to-token mix** each year, so the cash part stays payable.
-6. Compare honestly with option 2: it already splits a yearly pool by remaining ceiling without a price. What this path adds is cash on demand and a visible price. Both cost tax timing.
+6. **Set it up as in §13**, and ask for an advance ruling before the first pool payment.
+7. Compare honestly with option 2: it already splits a yearly pool by remaining ceiling without a price. What this path adds is cash on demand and a visible price. Both cost tax timing.
 
 ## 11. Questions for the accountant and counsel
 
 1. Is the money the CV puts in a redeemable pool a deductible cost (art. 49) or a profit distribution (art. 18)? Does the answer change once the token has a value at grant?
 2. Is a later rise in `v` interest on a debt (art. 55, art. 18, 4°), a fee, or a dividend?
-3. For a holder BV: is a claim the CV must pay on demand, whose amount rises with each pool top-up, a "zekere en vaststaande schuldvordering" before redemption? For directors and employees of the CV: is a rise in `v` "toegekend" before redemption? (For a self-employed natural person the cash rule applies: taxed on collection.)
+3. For a holder BV: is a claim the CV must pay on demand, whose amount rises with each pool top-up, a "zekere en vaststaande schuldvordering" before redemption? The more certain the debt is for the CV, the stronger this argument. (For a self-employed natural person the cash rule applies: taxed on collection. Directors and employees never get tokens.)
 4. How must the CV book the debt: at the full redemption value at year end? And the holder BV: at cost, without the rise?
-5. VAT: base and timing for pay in cash plus tokens; for tokens later redeemed; for tokens used to pay Refaqt.
+5. VAT: base and timing for pay in cash plus tokens; for tokens later redeemed; for tokens used to pay Refaqt. With an invoice at grant and an invoice at sale: what does the sale invoice cover, so that no value is taxed twice?
+8. Labour law: what keeps a contributor clearly self-employed (no authority, own hours, own tools), so that the work is not read as employment, which would bring wage rules and social contributions?
 6. Is a redeemable unit with a profit-linked price an investment instrument under Belgian law, even if it is not transferable?
 7. Can the CV's company law (distribution tests, art. 6:115–6:116 WVV) be avoided because this is a debt, or will a court read it as an equity right?
 
@@ -205,6 +227,7 @@ Verbatim Dutch texts from FisconetPlus, the Finance ministry's database (version
 | [Art. 49 WIB 92](https://www.minfin.fgov.be/myminfin-web/pages/public/fisconet/document/8802b3d4-4453-49cf-a374-e978e4614f43) | "Als beroepskosten zijn aftrekbaar de kosten die de belastingplichtige in het belastbare tijdperk heeft gedaan of gedragen om de belastbare inkomsten te verkrijgen of te behouden […]. Als in het belastbare tijdperk gedaan of gedragen worden beschouwd, de kosten die in dat tijdperk werkelijk zijn betaald of gedragen of het karakter van zekere en vaststaande schulden of verliezen hebben verkregen en als zodanig zijn geboekt." | The CV deducts the pool debt in the year it is booked, **if** it is a cost to earn income. |
 | [Art. 185 §1](https://www.minfin.fgov.be/myminfin-web/pages/public/fisconet/document/bf1f6e00-f321-4a51-835c-967f4c019b83) | "Vennootschappen zijn belastbaar op het totale bedrag van de winst, uitgekeerde dividenden inbegrepen […]" | A profit distribution does not reduce the CV's taxable profit. |
 | [Art. 18, 1°](https://www.minfin.fgov.be/myminfin-web/pages/public/fisconet/document/9ab8a978-3b07-4087-9298-b481f4414030) | "Dividenden omvatten: 1° alle voordelen toegekend door een vennootschap aan aandelen en winstbewijzen hoe ook genaamd, uit welken hoofde en op welke wijze ook verkregen;" | The risk: a token worth a share of the profit put in a pool can be a "winstbewijs hoe ook genaamd". |
+| [Art. 186](https://www.minfin.fgov.be/myminfin-web/pages/public/fisconet/document/fbf31b44-aeb5-4065-a884-e5c941f57a9c) | "Wanneer een vennootschap op enige wijze eigen aandelen verkrijgt, wordt als uitgekeerd dividend aangemerkt het positieve verschil tussen de verkrijgingsprijs […] en het gedeelte van het gerevaloriseerde gestorte kapitaal dat de verkregen aandelen vertegenwoordigen." | Shares only; shows that a sale back to the company can be a dividend. |
 | [Art. 53, 10°](https://www.minfin.fgov.be/myminfin-web/pages/public/fisconet/document/69b77d81-d360-48f5-a66c-fa9eee78daca) | "alle kosten in zover deze op onredelijke wijze de beroepsbehoeften overtreffen;" | The size test, even in the fee reading. |
 | [Art. 55](https://www.minfin.fgov.be/myminfin-web/pages/public/fisconet/document/730dd7fd-fd6b-4b77-ac4a-230e1c7a8777) | "Interesten van obligaties, leningen, schulden […] worden slechts als beroepskosten aangemerkt in zover ze niet hoger zijn dan […] de overeenkomstig de marktrente geldende rentevoet, rekening houdende met […] het aan de verrichting verbonden risico […]" | Applies only if the rise in `v` is read as interest on a debt. |
 | [Art. 57, 1°](https://www.minfin.fgov.be/myminfin-web/pages/public/fisconet/document/0e459b3a-3614-42a4-82e6-de236650e3f9) | "De volgende kosten worden slechts als beroepskosten aangenomen wanneer ze worden verantwoord door individuele fiches […]: 1° commissies, makelaarslonen, […] erelonen, gratificaties, vergoedingen of voordelen van alle aard die voor de verkrijgers […] belastbare beroepsinkomsten zijn […]" (not for supplies invoiced under VAT, third paragraph) | Fees to contributors who do not invoice with VAT need fiches. |
@@ -217,9 +240,34 @@ Verbatim Dutch texts from FisconetPlus, the Finance ministry's database (version
 
 Not found online: the text of the royal decree of 29 April 2019 (Justel blocks automated access) and the administration's own commentary on art. 27. The accountant should confirm both.
 
+## 13. Implementation and regulation
+
+**Short answer.** With non-transferable tokens, given only for work and recorded in Refaqt's own register (not on a blockchain), this is **mainly a commercial contract**. No MiCA authorisation and no FSMA approval appear to be needed. It still needs a few documents and two outside checks.
+
+**Regulation, point by point** (not legal advice; counsel to confirm):
+
+| Regime | Why it probably does not apply | Source and limit |
+| --- | --- | --- |
+| MiCA (EU crypto-asset regulation) | A MiCA crypto-asset is a digital value or right that "can be transferred and stored electronically" (art. 3(1)(5)). The joint EU supervisors' factsheet lists non-transferable tokens, such as loyalty points, as outside MiCA. A token that only Refaqt accepts would also sit in the "limited network" exclusion (art. 4(3)). | [Web3 research §3](../../analysis/2026-12-15_web3-research/liquidity-without-public-market.md#3-regulated-but-light-eu--belgian-paths-and-which-regime-applies-to-each-mechanism). The full MiCA text could not be read from EUR-Lex this session. Allowing transfers, or moving the register to a blockchain, reopens this. |
+| Prospectus rules (FSMA) | They cover a **public offer** of investment instruments. Here nobody buys tokens: each contributor gets them as pay under their own contract. The FSMA also lists offers to fewer than 150 persons among the cases with no prospectus and no information note. | FSMA FAQ on prospectus and information note; [web3 research §3](../../analysis/2026-12-15_web3-research/liquidity-without-public-market.md#3-regulated-but-light-eu--belgian-paths-and-which-regime-applies-to-each-mechanism) for the thresholds. Whether a non-transferable, redeemable unit is an "investment instrument" is still open (§11, Q6). |
+| E-money and payment services | E-money is issued against money received; tokens are issued for work, and only Refaqt accepts them (§7). | Not checked against the law text. Recheck if outside parties ever accept tokens. |
+| Company law | If the tokens are a debt, the CV's distribution tests do not apply to redemptions; if a court reads them as an equity right, they do. | §11, Q7. |
+
+**Steps to set it up:**
+
+1. **Contributor framework agreement**, one per contributor: self-employed or own company only; how work is accepted (random-reviewer process); 100 tokens per accepted full-time month; the cash-to-token mix; invoices at grant and at sale; non-transferable; what happens when the contributor stops or the CV is dissolved.
+2. **Token rules** adopted by the board (and shown to the general meeting if counsel advises it): the price formula `v = pool ÷ tokens`; how the board fills the pool each year (a share of profit after a solvency and liquidity check, never all revenue); the cap, written **without** a euro value per token or per month (§9); the redemption process (request, payment term, a limit per month if the pool is low); tokens that pay Refaqt for services; never for directors, employees or their companies.
+3. **Register:** a simple ledger of grants, redemptions and the pool balance, with a change log. Keep the pool money in a separate bank account, so it is always there when holders sell.
+4. **Accounting policy**, written and signed off by the accountant: how the CV books grants, pool top-ups, redemptions and the year-end debt.
+5. **VAT and invoicing procedure**, agreed with the accountant (§3.4).
+6. **Risk file** from the first month (§3.1).
+7. **Advance ruling** from the Belgian ruling office (DVB/SDA) on the one question that decides the design: cost for work (art. 49) or profit distribution (art. 18). Ask before the first pool payment.
+8. **Counsel check** on three points: investment instrument or not, false self-employment, and the company-law reading.
+
 ## Sources
 
 - BDO, "Hoe moeten cryptovaluta boekhoudkundig en fiscaal worden verwerkt?", *To The Point* edition 03, 2019 (in the shared Drive).
 - CBN/CNC advice 2021/16, 6 December 2021: [advice text (French)](https://www.cnc-cbn.be/fr/avis/evaluation-et-comptabilisation-des-cryptomonnaies-utilisees-comme-moyen-de-paiement); [CNC/CBN list](https://www.cnc-cbn.be/fr/taxonomy/term/1745); [Forum for the Future summary](https://blog.forumforthefuture.be/nl/article/nieuw-advies-cryptomunten-gebruik-als-betaalmiddel/13016).
 - WIB 92 articles and parliamentary question 853: FisconetPlus, links in §12.
+- FSMA, "In welke gevallen moet er een prospectus worden gepubliceerd en in welke gevallen een informatienota?": [FAQ 1](https://www.fsma.be/nl/faq/1-welke-gevallen-moet-er-een-prospectus-worden-gepubliceerd-en-welke-gevallen-een).
 - Tax rates and boxes: [analysis/belgian-tax-and-company-law.md](../../analysis/belgian-tax-and-company-law.md). Tax timing: [2026-12-15 research](../../analysis/2026-12-15_web3-research/tax-timing-illiquid-tokens.md).
