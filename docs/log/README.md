@@ -48,3 +48,4 @@ Chronological record of work. Entries: `YYYY-MM-DD_topic.md`. Every entry needs 
 | 2026-12-15 | [Months instead of hours, a √ split, one system; does the rising ceiling already price risk?](2026-12-15_months-sqrt-split-and-risk-in-the-rising-ceiling.md) | option-2 / governance leg / cross-cutting | finance, business-dev | 0 |
 | 2026-12-15 | [Grants that could fund the token and governance system](2026-12-15_grants-for-token-and-governance-system.md) | cross-cutting (funding) | finance, business-dev | 0 |
 | 2026-12-16 | [A price and member transfers allowed; a token redeemable at pool ÷ tokens](2026-12-16_pool-price-token.md) | new path (pool-price token) / cross-cutting | finance, business-dev | 0 |
+| 2026-12-17 | [Steward ownership, large multiples and a stock listing: how others solved it](2026-12-17_steward-ownership-large-multiples-and-listing.md) | capped participating bond / cash shares / cross-cutting | finance, business-dev | 0 |
