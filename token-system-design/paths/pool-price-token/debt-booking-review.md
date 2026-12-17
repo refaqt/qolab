@@ -196,7 +196,7 @@ Example numbers: the contributor agreement says 10% of revenue goes into the poo
 | When | Who does what | Refaqt books | Contributor invoices | Contributor's tax |
 | --- | --- | --- | --- | --- |
 | **Once, at the start** | Board adopts the token rules. Each contributor signs the framework agreement (10% formula, 100 tokens per accepted full-time month, non-transferable, pacing rule, invoice at sale). Refaqt opens a separate bank account for the pool. The accountant writes the accounting policy. | nothing | nothing | nothing |
-| **A month of work is accepted** | Reviewer accepts. Refaqt pays the cash part and enters 100 tokens in the register. | Cash part: a cost for services, VAT deductible. Tokens: **nothing** (register only; the total debt does not change, §4). | The cash part, with VAT, as today. **No invoice for the tokens.** | Cash part: income now. Tokens: nothing yet (open point 1 below). |
+| **A month of work is accepted** | Reviewer accepts. Refaqt pays the cash part (the euro part of the month's pay, §12) and enters 100 tokens in the register. | Cash part: a cost for services, VAT deductible. Tokens: **nothing** (register only; the total debt does not change, §4). | The cash part, with VAT, as today. **No invoice for the tokens.** | Cash part: income now. Tokens: nothing yet (open point 1 below). |
 | **Refaqt earns revenue** | Refaqt moves 10% of that revenue (excluding VAT) to the pool account. The register shows the new price. Nobody decides anything. | Revenue as usual. **10% as a cost, and the same amount as a debt "owed to token holders".** The move to the pool account is between Refaqt's own accounts. This lowers Refaqt's taxable profit now. | nothing | nothing (the price rises; no cash) |
 | **The contributor sells tokens back** | Contributor asks; Refaqt pays tokens × price on that day, within the pacing rule, and burns the tokens. | Debt down, cash down. **No new cost** (it was booked when the money entered the pool). VAT on the invoice deductible. | **One invoice: the cash received, plus VAT.** Refaqt may draw it up for them (self-billing, by prior agreement). | Professional income in the year of the sale, also after they stop working (art. 28). |
 | **The contributor pays Refaqt for a service with tokens** | As a sale of tokens back, paid with the service instead of cash. | Service: revenue with VAT. Tokens: debt down. | As a sale: invoice the token value plus VAT. Refaqt invoices its service. The two offset. | As a sale. |
@@ -211,6 +211,47 @@ Example numbers: the contributor agreement says 10% of revenue goes into the poo
 3. **Contributor's BV.** Confirm that it is taxed at sale, not when money enters the pool (§5 correction).
 4. **Revenue:** counted when Refaqt invoices, or when the customer pays. When the customer pays is safer for cash.
 5. **Self-billing** set-up, if Refaqt draws up the sale invoices.
+
+## 12. Worked example in euros, VAT, the pacing rule and the risk note (2026-12-17)
+
+All euro amounts are **illustrative**, not proposals. VAT at 21%, the Belgian standard rate for services (accountant to confirm per case). The pool gets 10% of what customers pay, without VAT.
+
+**The cash part.** Each accepted month is paid partly in euros (the cash part) and partly in tokens. With invoicing at sale (§11), tax on the tokens arrives together with their cash, so the cash part no longer has to cover tax on tokens, unless open point 1 of §11 applies. The cash part is a normal fee; it is not a reference value for tokens.
+
+| Step | What happens | Pool | Tokens | Price | VAT |
+| --- | --- | ---: | ---: | ---: | --- |
+| Year 1 | A works 2 months: €3,000 cash part per month and 100 tokens per month. A invoices €6,000 + €1,260 VAT. | €0 | 200 | €0 | A charges €1,260; Refaqt pays it and deducts it |
+| Year 2 | Customers pay €60,000 + VAT. €6,000 goes to the pool. | €6,000 | 200 | €30 | none on the pool move |
+| | B works 1 month: €3,000 + €630 VAT, and 100 tokens. A's tokens fall from €6,000 to €4,000; B's are worth €2,000. Refaqt pays nothing extra. | €6,000 | 300 | €20 | B charges €630 on the cash part only |
+| | Customers pay €30,000 + VAT. €3,000 goes to the pool. | €9,000 | 300 | €30 | none |
+| | A sells 100 tokens: €3,000. A invoices €3,000 + €630 VAT. | €6,000 | 200 | €30 | A charges €630; Refaqt pays it from its main account and deducts it |
+| | B pays for machine time (€600 + €126 VAT) with 20 tokens. Refaqt invoices B €726; B invoices Refaqt €600 + €126 for the tokens. Both owe €726: offset, no money moves. €600 moves from the pool account to Refaqt's main account. | €5,400 | 180 | €30 | each side charges €126; B can deduct Refaqt's €126 only if the machine time is for B's business |
+
+Refaqt's costs for the pool: €9,000 (booked when the money entered). Money out of the pool: €3,000 + €600, and €5,400 still owed. €9,000 in total.
+
+**Pacing rule, as an example text:** "Sale requests received by the 1st of a month are paid on the 15th, at the price of the 14th. In one month Refaqt pays out at most 25% of the pool. If requests are higher, each request is paid the same share; the rest is paid the next month." With a separate pool account that always holds the full pool, the 25% limit is only a safety valve; the monthly date keeps it to one invoice a month per seller.
+
+**Risk note, once a year, internal (never published):**
+
+1. Work accepted this year: contributor-months, and the cash part paid per month.
+2. What the same work would cost on the market per month, with a dated source. The difference with the cash part is what contributors gave up.
+3. The chance of any payout, as the board sees it that year, with reasons: stage of the product, revenue forecast, months of cash left. A range, for example 10–25%.
+4. The fair range that follows: a payout up to about (what was given up ÷ chance of payout) is a fair expected price. Example: €4,000 given up per month at a 20% chance gives up to about €20,000 per month of work.
+5. Results so far, per year of work: months, cash part, token cash paid out, value still in tokens, including the years that got nothing.
+
+This is the evidence for the size test (art. 53, 10°): only the part that is unreasonably high can be refused, judged with what was known when the work was done.
+
+**Law or choice:**
+
+| Item | Law or choice |
+| --- | --- |
+| VAT on the cash part and on the cash at sale; the rate; the invoice and its deadline | law (unless the contributor uses the small-business VAT exemption; the threshold must be checked) |
+| When VAT on the token part becomes due | law; interpretation needed (§11 point 2) |
+| Whether tokens received at a price above zero are a payment in kind | law; interpretation needed, ask a ruling (§11 point 1) |
+| Booking the cost when money enters the pool; no booking at grant | accounting law, once the contract fixes the formula |
+| When a self-employed holder or a holder BV is taxed | law |
+| Self-billing | allowed only with a prior written agreement |
+| The size of the cash part and of the revenue share; the pacing rule; revenue counted at payment or at invoice; a separate pool account; the format of the risk note | choices, written in the contract and the token rules |
 
 ## Sources (checked 2026-12-16)
 
