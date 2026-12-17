@@ -282,7 +282,7 @@ Durable equipment is in scope. Consumable materials (items used up in a run) are
 ## 10. Open questions
 
 - The values of `r_I` and `k_I`, and whether the comparable exercise in §6 puts them at the same numbers as `r` and `k` or apart.
-- Whether a real 10× for capital is wanted, and therefore whether **two bases for capital** (§6) is pursued alongside this bond.
+- Whether a real 10× for capital is wanted, and therefore whether **two bases for capital** (§6) is pursued alongside this bond. How steward-owned companies that needed large risky capital solved this (cap per round, a cap that grows with time, liquidity, separate votes from economics, a ring-fenced project company): [2026-12-17 log](../../../docs/log/2026-12-17_steward-ownership-large-multiples-and-listing.md).
 - The holders'-meeting machinery for a CV bond under art. 6:19: availability, majorities, reserved matters, and whether per-head voting can be written into the issue conditions (§5.2).
 - Enforceability of majority amendment where it reduces an existing entitlement, with future-accrual-only as the protection (§5.3).
 - Whether the concentration cap is adopted, and at what percentage.
