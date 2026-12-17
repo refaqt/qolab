@@ -300,6 +300,10 @@ The founder asked: if the tax office says tokens received at a price above zero 
 | 2. Lock-up | New tokens cannot be sold for, say, 3 years | possibly still, on a lower value | yes | yes |
 | 3. Keep the design, ask a ruling | If the answer is yes: a larger cash part to pay the tax, and the risk of tax on value later lost | possibly | yes | yes |
 
+**Option 1 in numbers.** Every payment into the pool is split over **all** tokens that exist at that moment, old and new alike; nobody's earlier balance is touched. A has 200 tokens; €6,000 comes in, so A's balance is €6,000. B gets 100 tokens: B's balance is €0, A's stays €6,000. Then €3,000 comes in, split over 300 tokens (€10 each): A +€2,000 = €8,000, B +€1,000. (With one price for all tokens it was A €6,000 and B €3,000; the €9,000 total is the same.) Every token earns the same amount per payment from the day it is received; only the history differs.
+
+**Two choices that follow, open:** (a) when a holder takes money out, do they take only their balance and keep the tokens (which keep earning), or are tokens cancelled? (b) a lifetime limit per token (it stops earning once it has been credited a set amount), which replaces the pool cap and keeps each payout tied to a bounded price for the work (art. 53, 10°).
+
 Option 1 also makes each holder's euro amount final at each pool payment, so an invoice per pool payment becomes possible again (§11), and it ties every euro to the work of the person who receives it. It needs a founder decision, because it drops one price for all tokens.
 
 ## Sources (checked 2026-12-16)
