@@ -9,6 +9,8 @@ SPDX-License-Identifier: LicenseRef-Proprietary
 
 **Prevention rules applied:** [art. 53, 10° for the excess test](../../../docs/mistakes/2026-09-14_wrong-article-for-excess-test.md); [name the income category before the timing rule](../../../docs/mistakes/2026-12-16_wage-timing-test-applied-to-self-employed.md) (§5); [a board-decided pool is a profit participation](../../../docs/mistakes/2026-12-16_board-decided-pool-is-a-profit-participation.md) (written with this review).
 
+**Word used in this note:** a *top-up* is money that goes into the pool (since [ADR 2026-12-17](../../../docs/decisions/2026-12-17_pool-fed-by-revenue-share-by-contract.md): the fixed share of revenue).
+
 ---
 
 ## 1. Short answer
@@ -182,7 +184,7 @@ Decided ([ADR 2026-12-17](../../../docs/decisions/2026-12-17_pool-fed-by-revenue
 **Three points remain:**
 
 1. **Cash.** The CV now pays in loss years too, and holders can claim the pool at any time. Protect cash by a written pacing rule for payouts (a notice period, or a maximum share of the pool per month), never by stopping top-ups. This is what "a cash limit inside the formula" in §7 means.
-2. **Invoice base.** The CV's real cost is the top-up. A new grant when `v > 0` takes value from the other holders, not from the CV (§4). So the contributor's invoice and VAT should follow each holder's share of each top-up, or the cash at sale, not `100 × v` at grant. The accountant must fix this.
+2. **Invoice base.** Example: the pool holds €10,000 and there are 100 tokens, so the price is €100. A new contributor gets 100 tokens for a month of work. Now there are 200 tokens and the price is €50: the new tokens are worth €5,000, and the old holder lost €5,000. Refaqt paid nothing. An invoice of €5,000 + VAT at that moment would bill Refaqt for money it never pays. When €5,000 of revenue share later goes into the pool, each holder earns €2,500: that is Refaqt's real cost. The CV's real cost is the top-up. A new grant when `v > 0` takes value from the other holders, not from the CV (§4). So the contributor's invoice and VAT should follow each holder's share of each top-up, or the cash at sale, not `100 × v` at grant. The accountant must fix this.
 3. **Units of work.** The design gives 100 tokens per accepted full-time month ([ADR 2026-12-15](../../../docs/decisions/2026-12-15_effort-in-contribution-months.md)), not per hour. Keep it per month: no document may state euros per hour.
 
 ## Sources (checked 2026-12-16)
