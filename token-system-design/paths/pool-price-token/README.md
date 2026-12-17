@@ -11,6 +11,8 @@ SPDX-License-Identifier: LicenseRef-Proprietary
 
 Working notes: [2026-12-16 log](../../../docs/log/2026-12-16_pool-price-token.md). Model: [pool_token_sim.py](pool_token_sim.py).
 
+**Container variant (2026-12-17):** [containers-variant.md](containers-variant.md). Containers that grow from 100 to 1,000 tokens, filled newest first from the revenue share, sold when full. Solves tax at receipt and the loss for earlier holders; three points open.
+
 **Review of the debt question (2026-12-16, later the same day):** [debt-booking-review.md](debt-booking-review.md). Booking the pool as a debt does not make it a cost. As designed (the board chooses the size of the pool from profit), the top-up is most likely a share-out of profit: company tax at the CV, no deduction. It corrects §2, §3.2 (holder BV) and §10 item 1 below.
 
 ---
