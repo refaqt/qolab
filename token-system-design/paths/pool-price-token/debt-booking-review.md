@@ -22,7 +22,7 @@ SPDX-License-Identifier: LicenseRef-Proprietary
 4. **Then the CV pays company tax on the pool money.** The tax code turns a share-out of profit into a cost for **directors only** (art. 195 §1 WIB 92). For employees' profit shares under the 2001 law it says the opposite: not deductible (art. 198 WIB 92). There is no rule that makes a contributor's profit share a cost.
 5. **There is no separate "rise in price" to book.** The price is pool ÷ tokens. It rises only when money goes into the pool, and it falls when new tokens are granted. Booking the rise as a debt is the same as booking each top-up as a debt. New tokens do not add to the CV's debt at all (§4).
 6. **The worst case is tax twice, and it is realistic.** If the tax office refuses the deduction at the CV, but the contributor has already declared the money as their professional income, the same euro is taxed at the CV and again at the contributor (§6).
-7. **The cost reading can be made much stronger, but only by changing the design** (§7): the amount must be fixed by a formula in each contributor's agreement at the time of the work, which the board only applies; ideally a share of revenue, not of profit; and paid to the person for their own work, not as one price for every token. That moves the design back toward [option 2](../option-2-contingent-fee/README.md).
+7. **The cost reading can be made much stronger, but only by changing the design** (§7): the amount must be fixed by a formula in each contributor's agreement at the time of the work, which the board only applies; ideally a share of revenue, not of profit; and paid to the person for their own work, not as one price for every token. That moves the design back toward [option 2](../option-2-contingent-fee/README.md). *Update 2026-12-17: the founder chose a share of revenue that the board cannot stop; after that choice the third condition is not needed (§10).*
 
 ## 2. Two kinds of debt in Belgian accounts
 
@@ -136,7 +136,7 @@ In order of effect. Each item needs a decision by the founder, and items 1 and 2
 
 1. **Fix the amount in the contract, not by the board.** Each contributor agreement, signed before the work, states the formula that feeds the pool. The board applies it and has no choice about the size. A limit for cash and solvency is fine if it is part of the formula (for example "never more than the cash above a reserve of N months of costs"), not a yearly choice. This is the line between variable pay and a profit share in the CBN draft.
 2. **Use a share of revenue, not of profit.** A fixed share of invoiced revenue, added to the pool when the CV invoices, is variable pay or a royalty-like fee, not a share of profit. Trade-off: the CV then pays in a loss year too, so the cash limit of item 1 matters. This also changes the rule that the board decides each year ([forbidden feature 5](../../README.md#forbidden-features-every-contribution-row) still holds: nothing is owed before money enters the pool).
-3. **Pay each person for their own work, not one price for every token.** A payout tied to the contributor's own documented work, with their own ceiling, is pay. One price for all tokens is the shape of a profit certificate. This is what option 2's one-row ceiling does.
+3. **Pay each person for their own work, not one price for every token.** A payout tied to the contributor's own documented work, with their own ceiling, is pay. One price for all tokens is the shape of a profit certificate. This is what option 2's one-row ceiling does. *Reassessed 2026-12-17 (§10): with a contractual revenue share, non-transferable tokens issued only for accepted work already tie each payout to the holder's own work. One price per token is then not a problem.*
 4. **Keep membership out of the pool rules.** Contributors may hold governance shares, but the pool rules must never refer to being a member.
 5. **Keep what is already decided:** non-transferable; never for directors or employees; the contributor invoices.
 6. **Ask the advance ruling the right question.** Not "is it a debt?" but "is a contingent fee, fixed by a formula in each contributor agreement and fed from a share of revenue, a cost (art. 49) and not a distribution (art. 185, art. 18)?".
@@ -158,6 +158,32 @@ Option 2 feeds its yearly pool `P_t` with "policy % of profit or EBITDA", capped
 5. In the reading where the CV deducts, is a holder BV taxed at the top-up (certain and fixed claim) rather than at the sale (§5)?
 6. For a self-employed holder, does an amount that can be collected at any moment, but is left in the pool, count as collected (*geïnd*) under art. 27?
 7. Do the distribution tests (net-asset test and liquidity test, art. 6:115–6:116 WVV) apply to each top-up, and who must decide it (general meeting, or the board with a power in the articles)?
+
+## 10. Founder decisions, third round (2026-12-17), and what they change
+
+Decided ([ADR 2026-12-17](../../../docs/decisions/2026-12-17_pool-fed-by-revenue-share-by-contract.md)): the pool is fed by a fixed share of revenue, written in the contract; the board cannot stop money entering the pool. The founder also challenged item 3 of §7: tokens are already given per accepted unit of work, the price per token is simply the same for everyone, and a company could agree exactly that with subcontractors.
+
+**What changes:**
+
+| Point | Before (board chooses a share of profit) | After (fixed share of revenue by contract) |
+| --- | --- | --- |
+| Cost or share-out of profit (§3) | most likely a share-out of profit | variable pay for services: a cost |
+| Distribution tests of company law | apply to each top-up | do not apply |
+| Profit certificate, art. 18, 1° (§3.4) | close | weak: a right to revenue is not a right to profit |
+| Tax twice, outcome C (§6) | realistic | unlikely, as long as the booking follows the contract |
+| Size test, art. 53, 10° | applies | still applies; keep the risk file |
+
+**On one price for every token: the founder is right.** The concern in §3.2 and §4.3 was that one euro in the pool pays every token alike, which looks like a return on something held. That mattered because the board chose the euro from profit. With a contract, the picture is different:
+
+- Tokens are issued only for accepted work and cannot be transferred. So each top-up splits, by the number of tokens each person holds, into amounts that trace back to each person's own work. Holder *i* earns `tokens_i ÷ all tokens × top-up` each time money enters the pool.
+- That is a normal commercial deal: a revenue pool shared among contractors by units of work, agreed in advance. Royalty points on a film, or a collecting society that splits fees by registered works, work the same way, and the paying company deducts them.
+- So one price per token is a way to express each person's share. It is not a profit right in itself.
+
+**Three points remain:**
+
+1. **Cash.** The CV now pays in loss years too, and holders can claim the pool at any time. Protect cash by a written pacing rule for payouts (a notice period, or a maximum share of the pool per month), never by stopping top-ups. This is what "a cash limit inside the formula" in §7 means.
+2. **Invoice base.** The CV's real cost is the top-up. A new grant when `v > 0` takes value from the other holders, not from the CV (§4). So the contributor's invoice and VAT should follow each holder's share of each top-up, or the cash at sale, not `100 × v` at grant. The accountant must fix this.
+3. **Units of work.** The design gives 100 tokens per accepted full-time month ([ADR 2026-12-15](../../../docs/decisions/2026-12-15_effort-in-contribution-months.md)), not per hour. Keep it per month: no document may state euros per hour.
 
 ## Sources (checked 2026-12-16)
 

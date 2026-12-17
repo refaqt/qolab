@@ -43,6 +43,10 @@ None. The [mistake note](../mistakes/2026-12-16_board-decided-pool-is-a-profit-p
 - The seven questions in [review §9](../../token-system-design/paths/pool-price-token/debt-booking-review.md#9-questions-for-the-accountant-and-counsel).
 - Whether to change option 2's annex clause 8b so the board applies a formula instead of choosing the amount.
 
+## Follow-up, 2026-12-17
+
+The founder decided that the pool is a fixed share of revenue by contract, which the board cannot stop ([ADR 2026-12-17](../decisions/2026-12-17_pool-fed-by-revenue-share-by-contract.md)). The founder also challenged finding 7's "one price for every token". Reassessed in [review §10](../../token-system-design/paths/pool-price-token/debt-booking-review.md#10-founder-decisions-third-round-2026-12-17-and-what-they-change): with a contract, non-transferable tokens issued only for work tie each payout to the holder's own work, so one price per token is not a problem. The top-up now reads as a cost. Open: a payout pacing rule for cash, the invoice and VAT base, and the size of the revenue share.
+
 ## Next Steps
 
 1. Founder: decide whether the pool-price token is still worth pursuing, given that its own features (one price for every token, a board-chosen pool) are what make it a share of profit.

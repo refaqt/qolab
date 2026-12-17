@@ -34,6 +34,8 @@ Working notes: [2026-12-16 log](../../../docs/log/2026-12-16_pool-price-token.md
 - A contributor **invoices the tokens when they receive them**, and **invoices the CV again when they sell** tokens back.
 - It is accepted that a contributor pays tax when they sell tokens back to the CV.
 
+**Founder decisions, third round (2026-12-17):** the pool is fed by a **fixed share of revenue**, written in the contract, and the **board cannot stop** money entering the pool ([ADR 2026-12-17](../../../docs/decisions/2026-12-17_pool-fed-by-revenue-share-by-contract.md)). Cash is protected by a written pacing rule for payouts, not by stopping top-ups. What this changes: [debt-booking review §10](debt-booking-review.md#10-founder-decisions-third-round-2026-12-17-and-what-they-change).
+
 **Reading of the cap used here.** €100 is a reference value per token. With 100 tokens per month, that is **€10,000 per full-time month**. The cap keeps `v ≤ €2,000` (20 × €100) while all tokens are with contributors. Money above the cap stays with the CV as ordinary profit. If a different reading was meant, §5 and §6 change in scale, not in shape. **The cap does not set the price.** The price is always the money actually in the pool ÷ tokens; the cap only limits how much money may be in the pool. The concern in §9 is different: writing the cap as 20 × €100 puts a reference value per token (so per month of work) and a multiple into the rules.
 
 ## 2. Short answers
