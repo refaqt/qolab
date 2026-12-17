@@ -40,5 +40,5 @@ The four questions in [containers-variant §8](../../token-system-design/paths/p
 
 ## Next Steps
 
-1. ~~Founder: answer the four questions.~~ Done. Founder: confirm that a sold container is closed and its unfilled part lapses.
+1. ~~Founder: answer the four questions.~~ Done. ~~Confirm that a sold container is closed.~~ Confirmed. The founder then changed the order to **newest first only**; the ADR was amended the same day.
 2. If the variant is chosen: an ADR for the published size and lid, then update the framework agreement checklist.

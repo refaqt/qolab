@@ -116,11 +116,12 @@ Model: [containers_sim.py](containers_sim.py). Monthly steps, 20 years, 1 token 
 Recorded in [ADR 2026-12-17](../../../docs/decisions/2026-12-17_container-variant-rules-and-published-size.md), which lists all consequences.
 
 1. **1 token = €1.** A full-time month starts at €10,000 and can grow to €100,000.
-2. **Tokens placed are owed for sure.** Refaqt pays a container when it is full, or earlier when the contributor asks. Refaqt deducts when tokens are placed; a contributor's BV is taxed then too. A sold container is closed (reading to confirm).
-3. **Half oldest first, half newest first.**
+2. **Tokens placed are owed for sure.** Refaqt pays a container when it is full, or earlier when the contributor asks. Refaqt deducts when tokens are placed; a contributor's BV is taxed then too. A sold container is closed.
+3. ~~Half oldest first, half newest first.~~ **Newest first only** (changed by the founder later the same day). The mix results below are kept for comparison; the newest-first results are in §7.
+5. **A container sold before it is full is closed**; its unfilled part lapses (confirmed).
 4. **The size and the lid are published**, by ADR.
 
-**The mix in the model** (same scenarios as §7; in brackets: tokens placed in containers not yet full, which the contributor may now take out at any time):
+**The mix in the model (not chosen; for comparison)** (same scenarios as §7; in brackets: tokens placed in containers not yet full, which the contributor may now take out at any time):
 
 | Year of work | A1 | A2 | A3 | A4 | A5 | B3 | B4 | B5 | B6 | B7 | B8 | B9 | B10 | All |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
