@@ -253,6 +253,35 @@ This is the evidence for the size test (art. 53, 10°): only the part that is un
 | Self-billing | allowed only with a prior written agreement |
 | The size of the cash part and of the revenue share; the pacing rule; revenue counted at payment or at invoice; a separate pool account; the format of the risk note | choices, written in the contract and the token rules |
 
+## 13. Paying with tokens, launching without a ruling, and what the payout at sale is (2026-12-17)
+
+**Paying Refaqt with tokens: no money needs to move.** Both invoices are made and both VAT amounts are declared, but the two debts are set off against each other (*schuldvergelijking*). Write the right to set off in the framework agreement, and note on both invoices "settled by set-off with invoice no. …". Refaqt books its claim on the contributor against its debt to the contributor. In the register the tokens are cancelled, and the same euro amount moves from the pool account to Refaqt's main account, so the pool account keeps matching the debt.
+
+**Without an advance ruling.** Launching without one is a normal Belgian choice ([2026-09-14 no-ruling log](../../../docs/log/2026-09-14_no-ruling-reserve-and-lookback.md)). For this path the possible failures are:
+
+| If the tax office later says … | Who pays what | Can a reserve cover it? |
+| --- | --- | --- |
+| part of the pool payments was unreasonably high (art. 53, 10°) | Refaqt: company tax on that part, plus late interest; contributors unchanged | yes: this is what a reserve is for |
+| tokens received at a price above zero were already pay (§11 point 1) | contributors: income tax earlier; both sides: VAT earlier, which Refaqt can reclaim, so mainly late interest and possible fines | partly; mostly a timing cost |
+| the pool money is a dividend after all | Refaqt: no deduction on all of it, and 30% withholding tax | not realistically; this is a shape problem, made unlikely by the revenue share by contract |
+| a contributor was in fact an employee | social security for both sides, years back | no; prevent it with real independence |
+
+**Reserve.** Keep it as ordinary cash, not as a booked provision (it is not deductible). Size it to the first row only, for the years the tax office can still reopen (normally the last 3): company tax on the pool payments that fall above the fair range in the yearly risk note, plus about 3 years of late interest. In years with no pool payments it is zero. If the risk note shows all payouts inside the fair range, it can stay small.
+
+**Fines.** Yes, possible: a tax increase of 10% to 200% of the extra tax (art. 444 WIB 92), depending on good faith and repeats; a first offence in good faith can be waived. Late interest runs from the original due date (in 2026: 4% a year on income tax, 8% a year on VAT; check the current rates). An increase also blocks the use of carried-forward losses against the extra tax (art. 206/3). A position that is openly documented and arguable is not fraud; fraud needs intent. Sources: the 2026-09-14 log.
+
+**What the payout at sale is.** There are two ways to describe the money Refaqt pays when a contributor sells tokens:
+
+| | A. The rest of the price for past work (recommended) | B. The price for buying back an asset |
+| --- | --- | --- |
+| What the token is | a record that Refaqt still owes part of the price for accepted work, and that this part depends on revenue | an asset the contributor owns, like a claim or a security |
+| The invoice says | "Deferred fee for work accepted in [months], under framework agreement art. …, settled by redemption of N tokens at €X: €…; VAT 21%: €…" | "Sale of N tokens at €X", possibly without VAT |
+| Refaqt's deduction | consistent: Refaqt deducted a cost for services when money entered the pool, and the invoice is for services | inconsistent: a rise in the value of an asset is a return on capital. The tax office then asks why Refaqt deducted it as pay. It becomes interest (limited by art. 55) or a dividend (art. 18) |
+| Contributor's tax | professional income | for a self-employed person, a gain on an asset used in the work is still professional income (art. 27, 3°); no gain |
+| VAT | 21%, but it costs nobody: the contributor passes it on, Refaqt reclaims it | perhaps exempt, but saving VAT that costs nobody is no gain |
+
+So B saves nothing and puts Refaqt's deduction at risk. Choose A, and make the register record which month each token came from, so each sale invoice can name the work it pays for.
+
 ## Sources (checked 2026-12-16)
 
 - CBN/CNC, draft advice 2026/XX "Winstuitkering: de uitkeringstesten voor de BV en CV", draft of 20 May 2026, §5–7 and §21: [PDF](https://www.cnc-cbn.be/sites/default/files/2026/draft/Winstuitkering_ED.pdf).
