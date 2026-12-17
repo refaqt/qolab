@@ -12,11 +12,18 @@ def run(order, work, setaside, months=240, start=100, grow=10, lid=1000, per_fte
         money=setaside(m)
         if order=='newest': open_.sort(key=lambda c:-c['m'])
         elif order=='oldest': open_.sort(key=lambda c:c['m'])
-        if order in('newest','oldest'):
-            for c in open_:
+        def fill(seq, money):
+            for c in seq:
                 if money<=0: break
                 need=cap(c)-c['tok']; x=min(need,money); c['tok']+=x; money-=x
-        else: # pro rata by remaining capacity
+            return money
+        if order in('newest','oldest'):
+            money=fill(open_, money)
+        elif order=='mix':  # half newest first, half oldest first; leftovers go to the other half
+            new_=sorted(open_,key=lambda c:-c['m']); old_=sorted(open_,key=lambda c:c['m'])
+            left=fill(new_, money/2)+fill(old_, money/2)
+            money=fill(new_, fill(old_, left))
+        elif order=='prorata': # pro rata by remaining capacity
             for _ in range(20):
                 rem=[(c,cap(c)-c['tok']) for c in open_ if cap(c)-c['tok']>1e-9]
                 tot=sum(r for _,r in rem)
@@ -41,7 +48,7 @@ def sa(level_y4, level_y11):
     return lambda m: 0 if m<36 else (level_y4 if m<120 else level_y11)
 for name,s in [('S1: 15k/month from year 4, 30k from year 11',sa(15000,30000)),('S2: 25k/month from year 4, 25k after',sa(25000,25000))]:
     print('==',name)
-    for order in ('newest','oldest','prorata'):
+    for order in ('newest','oldest','mix','prorata'):
         co,m=run(order,work,s)
         sm=summary(co,m)
         tot_paid=sum(v[1] for v in sm.values()); tot_start=sum(v[0] for v in sm.values())

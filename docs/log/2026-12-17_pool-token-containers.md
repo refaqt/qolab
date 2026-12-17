@@ -32,13 +32,13 @@ Tokens of different ages are too complicated. Replace them with containers, keep
 
 ## Decisions
 
-None.
+Later the same day the founder answered the four questions: €1 per token; placed tokens owed for sure, paid when the container is full or earlier on request; half oldest first, half newest first; size and lid published. Recorded in [ADR 2026-12-17](../decisions/2026-12-17_container-variant-rules-and-published-size.md), with its consequences. The mix in the model: the founding work is paid early; current work is paid 1× only when the newest half covers new containers; the middle years wait longest ([variant §9](../../token-system-design/paths/pool-price-token/containers-variant.md#9-founder-decisions-2026-12-17-and-what-they-change)).
 
 ## Open Questions
 
-The four questions in [containers-variant §8](../../token-system-design/paths/pool-price-token/containers-variant.md#8-open-questions-for-the-founder).
+The four questions in [containers-variant §8](../../token-system-design/paths/pool-price-token/containers-variant.md#8-open-questions-for-the-founder-answered-2026-12-17-9).
 
 ## Next Steps
 
-1. Founder: answer the four questions.
+1. ~~Founder: answer the four questions.~~ Done. Founder: confirm that a sold container is closed and its unfilled part lapses.
 2. If the variant is chosen: an ADR for the published size and lid, then update the framework agreement checklist.
