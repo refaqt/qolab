@@ -282,6 +282,26 @@ This is the evidence for the size test (art. 53, 10°): only the part that is un
 
 So B saves nothing and puts Refaqt's deduction at risk. Choose A, and make the register record which month each token came from, so each sale invoice can name the work it pays for.
 
+## 14. If tokens are taxed when received: double tax, losses, and a design fix (2026-12-17)
+
+The founder asked: if the tax office says tokens received at a price above zero are taxed at receipt (§11 point 1), is that double tax at sale, and what if the price then falls?
+
+**Not double tax, if done right, but the law is not clear.** Example: 100 tokens received at €20, so €2,000 taxed at receipt (and VAT on €2,000). Later sold at €30, so €3,000 received. Done right, only the extra €1,000 is taxed at sale, so the total taxed is €3,000, the cash received. But the extra €1,000 can be read three ways for a self-employed person: as more fee (taxed), as a gain on an asset used in the work (taxed, art. 27, 3°), or as a gain on a private asset (usually not taxed). The third reading helps the contributor, but it means the later pool money is a return on the contributor's own asset, and then Refaqt cannot deduct it. So tax at receipt splits the story that §13 keeps together.
+
+**If the price falls.** 100 tokens received at €20 (€2,000 taxed), sold at €12 (€1,200 received). The contributor was taxed on €800 they never got. A self-employed person can probably set that loss against other professional income only if the tokens count as an asset used in the work; a contributor's BV can write the tokens down. VAT already paid on the €800 might be corrected with a credit note. All three points are for the accountant. And the contributor has to pay the tax at receipt without cash, so either the cash part must be larger, or they must sell tokens at once, at a price they think is too low.
+
+**The cause is in the design.** One price for all tokens means a new token takes, the moment it is issued, a share of money that is already in the pool. That share is real value at receipt, which is why the tax office could tax it. It is also why earlier holders lose value each time someone new joins (§4).
+
+**Fix options:**
+
+| Option | How it works | Tax at receipt | Old holders lose value when someone joins | One price for all |
+| --- | --- | --- | --- | --- |
+| 1. New tokens share only in **future** pool money (recommended) | Each time money enters the pool, it is split over the tokens that exist at that moment and credited to each holder's balance in the register. A new token gets nothing from money already there. | no: a new token is worth €0 until new money comes in | no | no: each holder sees their own balance; tokens from different months are worth different amounts |
+| 2. Lock-up | New tokens cannot be sold for, say, 3 years | possibly still, on a lower value | yes | yes |
+| 3. Keep the design, ask a ruling | If the answer is yes: a larger cash part to pay the tax, and the risk of tax on value later lost | possibly | yes | yes |
+
+Option 1 also makes each holder's euro amount final at each pool payment, so an invoice per pool payment becomes possible again (§11), and it ties every euro to the work of the person who receives it. It needs a founder decision, because it drops one price for all tokens.
+
 ## Sources (checked 2026-12-16)
 
 - CBN/CNC, draft advice 2026/XX "Winstuitkering: de uitkeringstesten voor de BV en CV", draft of 20 May 2026, §5–7 and §21: [PDF](https://www.cnc-cbn.be/sites/default/files/2026/draft/Winstuitkering_ED.pdf).
