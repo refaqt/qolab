@@ -117,6 +117,8 @@ The [path note §3.2](README.md#32-at-the-holders-taxed-once-when-they-collect) 
 
 So the two ends cannot both win. In the reading where the CV deducts, a holder BV is taxed in the same year. In the reading where the holder BV defers, the CV does not deduct.
 
+*Correction 2026-12-17:* this argument overlooked dilution (§4). Each new grant lowers the price, so a holder's claim can fall after the money entered the pool. The CV's total debt is certain; **each holder's share of it is not**. That supports taxing a holder BV when it sells, not when money enters the pool. The accountant must decide (§11).
+
 **Self-employed natural person.** The income category is *baten* (art. 27 WIB 92). Its timing rule is the cash rule: "De baten blijven dus belastbaar op het ogenblik van hun inning" (same parliamentary answer). So a self-employed holder is taxed when they sell tokens back, as the path note says. One point for the accountant: whether an amount that the holder can collect at any moment, but leaves in the pool, still counts as not yet collected. No Belgian source on this for *baten* was found in this session; do not assume either way.
 
 ## 6. The outcomes side by side
@@ -184,8 +186,31 @@ Decided ([ADR 2026-12-17](../../../docs/decisions/2026-12-17_pool-fed-by-revenue
 **Three points remain:**
 
 1. **Cash.** The CV now pays in loss years too, and holders can claim the pool at any time. Protect cash by a written pacing rule for payouts (a notice period, or a maximum share of the pool per month), never by stopping top-ups. This is what "a cash limit inside the formula" in §7 means.
-2. **Invoice base.** Example: the pool holds €10,000 and there are 100 tokens, so the price is €100. A new contributor gets 100 tokens for a month of work. Now there are 200 tokens and the price is €50: the new tokens are worth €5,000, and the old holder lost €5,000. Refaqt paid nothing. An invoice of €5,000 + VAT at that moment would bill Refaqt for money it never pays. When €5,000 of revenue share later goes into the pool, each holder earns €2,500: that is Refaqt's real cost. The CV's real cost is the top-up. A new grant when `v > 0` takes value from the other holders, not from the CV (§4). So the contributor's invoice and VAT should follow each holder's share of each top-up, or the cash at sale, not `100 × v` at grant. The accountant must fix this.
+2. **Invoice base.** Example: the pool holds €10,000 and there are 100 tokens, so the price is €100. A new contributor gets 100 tokens for a month of work. Now there are 200 tokens and the price is €50: the new tokens are worth €5,000, and the old holder lost €5,000. Refaqt paid nothing. An invoice of €5,000 + VAT at that moment would bill Refaqt for money it never pays. When €5,000 of revenue share later goes into the pool, that €5,000 is Refaqt's real cost. A new grant when `v > 0` takes value from the other holders, not from the CV (§4). Each holder's share keeps moving with later grants, so the only amount that is final per person is the cash at sale. Recommended: no invoice for tokens at grant; one invoice at sale (§11). *Corrected 2026-12-17: an earlier version also offered an invoice for each holder's share of each top-up; dilution makes those amounts not final.*
 3. **Units of work.** The design gives 100 tokens per accepted full-time month ([ADR 2026-12-15](../../../docs/decisions/2026-12-15_effort-in-contribution-months.md)), not per hour. Keep it per month: no document may state euros per hour.
+
+## 11. Who does what, when (recommended flow, to be confirmed by the accountant)
+
+Example numbers: the contributor agreement says 10% of revenue goes into the pool.
+
+| When | Who does what | Refaqt books | Contributor invoices | Contributor's tax |
+| --- | --- | --- | --- | --- |
+| **Once, at the start** | Board adopts the token rules. Each contributor signs the framework agreement (10% formula, 100 tokens per accepted full-time month, non-transferable, pacing rule, invoice at sale). Refaqt opens a separate bank account for the pool. The accountant writes the accounting policy. | nothing | nothing | nothing |
+| **A month of work is accepted** | Reviewer accepts. Refaqt pays the cash part and enters 100 tokens in the register. | Cash part: a cost for services, VAT deductible. Tokens: **nothing** (register only; the total debt does not change, §4). | The cash part, with VAT, as today. **No invoice for the tokens.** | Cash part: income now. Tokens: nothing yet (open point 1 below). |
+| **Refaqt earns revenue** | Refaqt moves 10% of that revenue (excluding VAT) to the pool account. The register shows the new price. Nobody decides anything. | Revenue as usual. **10% as a cost, and the same amount as a debt "owed to token holders".** The move to the pool account is between Refaqt's own accounts. This lowers Refaqt's taxable profit now. | nothing | nothing (the price rises; no cash) |
+| **The contributor sells tokens back** | Contributor asks; Refaqt pays tokens × price on that day, within the pacing rule, and burns the tokens. | Debt down, cash down. **No new cost** (it was booked when the money entered the pool). VAT on the invoice deductible. | **One invoice: the cash received, plus VAT.** Refaqt may draw it up for them (self-billing, by prior agreement). | Professional income in the year of the sale, also after they stop working (art. 28). |
+| **The contributor pays Refaqt for a service with tokens** | As a sale of tokens back, paid with the service instead of cash. | Service: revenue with VAT. Tokens: debt down. | As a sale: invoice the token value plus VAT. Refaqt invoices its service. The two offset. | As a sale. |
+| **Year end** | Refaqt checks that the debt equals the pool account and the register; writes the yearly risk note. | Debt = pool balance. | nothing | nothing for unsold tokens |
+
+**Check:** over the years, the invoices for all sales add up to all the money that entered the pool. So every euro Refaqt deducts comes back as a contributor's invoiced income.
+
+**Open points for the accountant:**
+
+1. **Tokens received while the price is above zero.** They can be sold at once, so the tax office may see a payment in kind at that moment: VAT and income tax on their value at grant (art. 27, 2° for a self-employed person). If so, the grant needs an invoice after all, and the sale invoice covers only the difference, with a credit note if the price fell.
+2. **VAT timing.** Confirm that VAT on the token part is due at sale, when the amount per person is first known.
+3. **Contributor's BV.** Confirm that it is taxed at sale, not when money enters the pool (§5 correction).
+4. **Revenue:** counted when Refaqt invoices, or when the customer pays. When the customer pays is safer for cash.
+5. **Self-billing** set-up, if Refaqt draws up the sale invoices.
 
 ## Sources (checked 2026-12-16)
 
