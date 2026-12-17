@@ -135,3 +135,43 @@ What it shows:
 - **The middle waits longest.** Containers from the middle years (A4–B7 in S1) are reached by neither half for a long time. Their placed tokens can be taken out on request.
 
 The model does not simulate contributors choosing to sell early; it shows what is placed.
+
+## 10. The full flow in euros and VAT (2026-12-17, newest first)
+
+Illustrative amounts. VAT 21% (Belgian standard rate for services; the accountant confirms per case). Cash part €3,000 per full-time month. 10% of what customers pay, without VAT, goes into the pool; 1 token = €1. A contributor's 100 containers of one month are shown together: they start at 10,000 tokens and grow by 1,000 a month while not full.
+
+| Month | What happens | Containers after filling | Refaqt books | Invoice to Refaqt |
+| --- | --- | --- | --- | --- |
+| Jan | A works full-time | A-Jan 0 / 10,000 | cost €3,000; VAT €630 to reclaim | A: cash part €3,000 + €630 VAT |
+| Feb | A works full-time | A-Jan 0 / 11,000; A-Feb 0 / 10,000 | cost €3,000; VAT €630 to reclaim | A: €3,000 + €630 |
+| Mar | B works full-time. A customer pays €150,000 + €31,500 VAT. €15,000 goes to the pool: B-Mar gets 10,000 (full), A-Feb gets 5,000 | B-Mar **full**; A-Feb 5,000 / 11,000; A-Jan 0 / 12,000 | B's cash part €3,000 + €630; revenue €150,000, VAT €31,500 to pay; pool: cost €15,000 and debt €15,000 (B €10,000, A €5,000); €15,000 to the pool account | B: €3,000 + €630 |
+| End of Mar | B-Mar is sold | — | debt −€10,000, cash −€12,100; VAT €2,100 to reclaim; no new cost | B: "deferred fee for work accepted in March, 10,000 tokens × €1" €10,000 + €2,100 |
+| Apr | A customer pays €100,000 + €21,000 VAT. €10,000 to the pool: A-Feb gets 7,000 (full), A-Jan gets 3,000 | A-Feb **full** at 12,000; A-Jan 3,000 / 13,000 | revenue €100,000, VAT €21,000 to pay; pool: cost €10,000, debt €10,000 | — |
+| End of Apr | A-Feb is sold | — | debt −€12,000, cash −€14,520; VAT €2,520 to reclaim | A: deferred fee for February, €12,000 + €2,520 |
+| May | A asks to sell A-Jan early. It is closed; the empty part lapses | — | debt −€3,000, cash −€3,630; VAT €630 to reclaim | A: deferred fee for January, €3,000 + €630 |
+
+**Check:** Refaqt booked €25,000 of pool cost and paid out €10,000 + €12,000 + €3,000 = €25,000. Nothing is left owed.
+
+**Multiples:** B-Mar 1.0× (filled in its own month); A-Feb 1.2× (waited two months); A-Jan 0.3×, because A chose cash now. Had A waited, A-Jan would have kept growing by 1,000 tokens a month, up to 100,000, filled only with money left after all newer containers.
+
+**VAT over these months:**
+
+| Who | Charges | Reclaims | Pays to the state |
+| --- | ---: | ---: | ---: |
+| Refaqt | €52,500 on its sales | €7,140 on contributor invoices (€1,890 cash parts + €5,250 payouts) | €45,360 |
+| A | €4,410 (2 × €630 + €2,520 + €630) | its own business costs | €4,410 minus what it reclaims |
+| B | €2,730 (€630 + €2,100) | its own business costs | €2,730 minus what it reclaims |
+
+The VAT on contributor invoices costs Refaqt nothing in the end: it pays it and reclaims it in its next VAT return. A contributor who uses the small-business VAT exemption charges no VAT.
+
+**Contributors' income tax:**
+
+| | A (self-employed) | B (self-employed) |
+| --- | --- | --- |
+| Cash parts | €6,000, taxed in the year paid | €3,000 |
+| Containers | €12,000 (April) + €3,000 (May), taxed when paid | €10,000 (end of March) |
+| Total for the work | €21,000 for two months | €13,000 for one month |
+
+If a contributor works through their own company (BV), the company is probably taxed when tokens are placed in its containers (March and April here), not when it sells.
+
+**Still for the accountant:** VAT on container payouts due at sale; whether payment on request changes when a self-employed contributor is taxed; the BV timing; revenue counted when the customer pays.
