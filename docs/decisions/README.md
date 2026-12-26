@@ -29,3 +29,4 @@ Architecture Decision Records. One file per decision: `YYYY-MM-DD_topic.md`. Whi
 | 2026-12-16 | [Transfer between members and a price per unit are allowed when a path needs them](2026-12-16_member-transfer-and-price-allowed-when-needed.md) |
 | 2026-12-17 | [Pool-price token: a fixed share of revenue goes into the pool by contract; the board cannot stop it](2026-12-17_pool-fed-by-revenue-share-by-contract.md) |
 | 2026-12-17 | [Container variant: €1 tokens, owed for sure, filled newest first, size and lid published](2026-12-17_container-variant-rules-and-published-size.md) |
+| 2026-12-26 | [The container design is the live path; the pool gets 10% of sales of goods and licences](2026-12-26_container-design-is-the-live-path.md) |
