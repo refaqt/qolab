@@ -6,9 +6,11 @@ SPDX-License-Identifier: LicenseRef-Proprietary
 # ADR — The container design is the live path; the pool gets 10% of sales of goods and licences
 
 - **Date:** 2026-12-26
+- **Changed the same day:** the founder set the start size of one container at €1,000 (decision 4).
 - **Status:** Accepted (design) by the founder. A lawyer and an accountant must check it before anyone signs.
 - **Replaces:** the status of [option 2](../../token-system-design/paths/option-2-contingent-fee/README.md) as the live path. Option 2 is now paused, not rejected.
 - **Amends:** decision 1 of [ADR 2026-12-17 revenue share](2026-12-17_pool-fed-by-revenue-share-by-contract.md). The percentage is now 10%, and it counts for part of the revenue only.
+- **Amends:** decision 1 of [ADR 2026-12-17 container variant](2026-12-17_container-variant-rules-and-published-size.md): fewer and larger containers.
 - **Keeps:** all other rules of [ADR 2026-12-17 container variant](2026-12-17_container-variant-rules-and-published-size.md): €1 per token, owed for sure when placed, newest first, size and lid published.
 
 ## Context
@@ -22,19 +24,28 @@ Refaqt also starts to sell engineering work to machine builders. That income mus
 1. **The container design is the live path.** New work goes into finishing it. The other designs wait.
 2. **10% of the revenue from sales of goods and licences goes into the pool,** without VAT.
 3. **Revenue from engineering work does not go into the pool.**
+4. **A new container has room for €1,000.** One accepted full-time month gives **10 containers**, so €10,000 in total at the start. Before, it was 100 containers of €100. The total does not change.
+
+**Assumption, to confirm by the founder:** growth and lid change in the same proportion. A container then grows by €100 a month while it is not full, up to €10,000. The containers of one month keep the same maximum as before: €100,000.
 
 ## Consequences
 
 - **The pool stays empty until Refaqt sells goods or licences.** With engineering orders only, containers fill with nothing. Contributors must hear this before they join.
 - **"Goods", "licences" and "engineering work" need exact definitions in the contract.** Otherwise Refaqt could choose per order what counts. That would bring back the board choice that ADR 2026-12-17 removed, and it could weaken the reading of the pool as a cost. See also the [mistake on board-decided pools](../mistakes/2026-12-16_board-decided-pool-is-a-profit-participation.md).
 - **Mixed orders need a fixed rule.** Example: a pilot axis with a licence and design hours in one price. The rule must be written before the first such order.
+- **Fewer containers to follow and to invoice:** 10 per full-time month, not 100.
+- **It takes longer to fill one container.** A new container of €1,000 needs €10,000 of sales of goods and licences. Before, it needed €1,000 of sales.
+- **Asking for money early can cost more.** The container closes, and its empty part lapses. That part can now be larger. The rule itself does not change.
+- **Some part-time factors do not give whole containers.** Factor 0.5 gives 5 and 0.1 gives 1, but 0.25 gives 2.5 and 0.75 gives 7.5. See Open.
 - **The simulations of 2026-12-17 count all revenue.** Read their amounts as revenue from goods and licences only.
 - **Directors and their companies get no containers.** This rule already existed. It includes the founder, through the company that is the director of Refaqt BV. Their reward needs another agreement.
 - The analysis of option 2 stays useful, for example its rules on exit and its contract checklist.
 
 ## Open
 
-- **The cash part per month of work.** The founder named €10,000 per month of work on 2026-12-26. It must be confirmed whether this is the cash part, or the start size of the containers (which is already €10,000).
+- **The cash part per month of work.** Not chosen yet. The €10,000 that the founder named is the total start size of the containers, not cash.
+- **Growth and lid per container:** confirm the assumption under decision 4.
+- **Half containers** for the factors 0.25 and 0.75. Proposal: give one container of half the size.
 - What happens to empty containers when someone stops, dies or is excluded.
 - Who may change the rules, and how.
 - Whether the deal can start with the BV, before a CV exists.

@@ -15,17 +15,18 @@ SPDX-License-Identifier: LicenseRef-Proprietary
 
 The founder chose the container design as the one QOLAB design to finish. The pool gets 10% of the revenue from sales of goods and licences. Engineering work does not count. The choice and its consequences are in the [decision](../decisions/2026-12-26_container-design-is-the-live-path.md).
 
-The path map and the entry pages now name the container design as the live path, and option 2 as paused. The design itself was not changed.
+The path map and the entry pages now name the container design as the live path, and option 2 as paused. Later the same day the founder set the start size of one container at €1,000. One full-time month then gives 10 containers, with the same total of €10,000.
 
 A two-page draft of the contributor deal is in the business repository `refaqt/refaqt-business`, in `docs/strategy/2026-12-26_qolab-and-fabriq-first-versions.md`.
 
 ## Open Questions
 
-- Is the €10,000 per month of work that the founder named the cash part, or the start size of the containers?
+- How high is the cash part per month of work? The €10,000 that the founder named is the total container size.
+- Do growth and lid change in proportion (€100 a month, up to €10,000 per container)?
 - The other open points are in the decision.
 
 ## Next Steps
 
-1. Founder: confirm the meaning of the €10,000.
+1. Founder: choose the cash part, and confirm growth and lid.
 2. Write the definitions of goods, licences and engineering work, and the rule for mixed orders.
 3. Lawyer and accountant: check the two-page deal.
