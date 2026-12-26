@@ -6,7 +6,7 @@ SPDX-License-Identifier: LicenseRef-Proprietary
 # ADR — The container design is the live path; the pool gets 10% of sales of goods and licences
 
 - **Date:** 2026-12-26
-- **Changed the same day:** the founder set the start size of one container at €1,000 (decision 4), confirmed the growth, and set steps of 0.1 month (decision 5).
+- **Changed the same day:** the founder set the start size of one container at €1,000 (decision 4), confirmed the growth, set steps of 0.1 month (decision 5), and decided how cash and containers combine (decisions 6 and 7).
 - **Status:** Accepted (design) by the founder. A lawyer and an accountant must check it before anyone signs.
 - **Replaces:** the status of [option 2](../../token-system-design/paths/option-2-contingent-fee/README.md) as the live path. Option 2 is now paused, not rejected.
 - **Amends:** decision 1 of [ADR 2026-12-17 revenue share](2026-12-17_pool-fed-by-revenue-share-by-contract.md). The percentage is now 10%, and it counts for part of the revenue only.
@@ -29,6 +29,8 @@ Refaqt also starts to sell engineering work to machine builders. That income mus
 
 Growth and lid change in the same proportion (confirmed by the founder). A container grows by €100 a month while it is not full, up to €10,000. The containers of one month keep the same maximum as before: €100,000.
 5. **Work is counted in steps of 0.1 month.** The part-time factor is 0.1, 0.2, 0.3 and so on, up to 1.0. One step gives one container, so there are only whole containers.
+6. **Cash and containers share the €10,000 of a full-time month.** Each step of 0.1 month is worth €1,000 at the start: either €1,000 in cash or one container, never both.
+7. **Refaqt pays cash only when it has the liquidity** (enough free money in the bank). If not, the whole month is paid in containers.
 
 ## Consequences
 
@@ -36,6 +38,9 @@ Growth and lid change in the same proportion (confirmed by the founder). A conta
 - **"Goods", "licences" and "engineering work" need exact definitions in the contract.** Otherwise Refaqt could choose per order what counts. That would bring back the board choice that ADR 2026-12-17 removed, and it could weaken the reading of the pool as a cost. See also the [mistake on board-decided pools](../mistakes/2026-12-16_board-decided-pool-is-a-profit-participation.md).
 - **Mixed orders need a fixed rule.** Example: a pilot axis with a licence and design hours in one price. The rule must be written before the first such order.
 - **Fewer containers to follow and to invoice:** 10 per full-time month, not 100.
+- **Refaqt never owes cash that it does not have,** as long as the split is fixed before the work starts.
+- **A month can bring nothing.** If it is paid only in containers and Refaqt sells no goods or licences, the contributor gets no money. Contributors must accept this in writing before they start.
+- **The more cash, the smaller the later payment.** This fits the risk note: container payouts are justified by what a contributor gave up.
 - **It takes longer to fill one container.** A new container of €1,000 needs €10,000 of sales of goods and licences. Before, it needed €1,000 of sales.
 - **Asking for money early can cost more.** The container closes, and its empty part lapses. That part can now be larger. The rule itself does not change.
 - **The simulations of 2026-12-17 count all revenue.** Read their amounts as revenue from goods and licences only.
@@ -44,7 +49,9 @@ Growth and lid change in the same proportion (confirmed by the founder). A conta
 
 ## Open
 
-- **The cash part per month of work.** The founder would pay €10,000 on 2026-12-26. Not final. With 10 containers on top, one month could bring €20,000 at the start size and €110,000 at most. The [risk note](../../token-system-design/paths/pool-price-token/debt-booking-review.md#12-worked-example-in-euros-vat-the-pacing-rule-and-the-risk-note-2026-12-17) justifies container payouts by what a contributor gave up: the market price minus the cash part. If €10,000 is the market price, nothing was given up. Proposal: cash and containers share the €10,000, for example €3,000 in cash and 7 containers.
+- **How the cash part is set.** Proposal: Refaqt announces the split before each quarter, with the same percentage for everyone. Agreed cash is then owed. Without an announcement, the quarter is paid in containers. If Refaqt could choose after the work, or per person, contributors could not trust the deal.
+- **What "liquidity" means,** for example a fixed number of months of running costs that must stay in the bank.
+- **A lawyer must check** if work paid only in containers is allowed, also for work that looks like employment.
 - What happens to empty containers when someone stops, dies or is excluded.
 - Who may change the rules, and how.
 - Whether the deal can start with the BV, before a CV exists.

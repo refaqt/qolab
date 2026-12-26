@@ -15,17 +15,17 @@ SPDX-License-Identifier: LicenseRef-Proprietary
 
 The founder chose the container design as the one QOLAB design to finish. The pool gets 10% of the revenue from sales of goods and licences. Engineering work does not count. The choice and its consequences are in the [decision](../decisions/2026-12-26_container-design-is-the-live-path.md).
 
-The path map and the entry pages now name the container design as the live path, and option 2 as paused. Later the same day the founder set the start size of one container at €1,000. One full-time month then gives 10 containers, with the same total of €10,000. The founder also confirmed the growth (€100 a month, up to €10,000 per container) and set steps of 0.1 month for part-time work.
+The path map and the entry pages now name the container design as the live path, and option 2 as paused. Later the same day the founder set the start size of one container at €1,000. One full-time month then gives 10 containers, with the same total of €10,000. The founder also confirmed the growth (€100 a month, up to €10,000 per container) and set steps of 0.1 month for part-time work. Cash and containers share the €10,000 of a full month. Refaqt pays cash only when it has the liquidity; otherwise the month is paid in containers.
 
 A two-page draft of the contributor deal is in the business repository `refaqt/refaqt-business`, in `docs/strategy/2026-12-26_qolab-and-fabriq-first-versions.md`.
 
 ## Open Questions
 
-- How high is the cash part? The founder would pay €10,000 per month. Does that come on top of the containers, or do cash and containers share the €10,000?
+- Who sets the cash part, when, and what counts as enough liquidity? The decision has a proposal.
 - The other open points are in the decision.
 
 ## Next Steps
 
-1. Founder: choose the cash part.
+1. Founder: accept or change the proposal on how the cash part is set.
 2. Write the definitions of goods, licences and engineering work, and the rule for mixed orders.
 3. Lawyer and accountant: check the two-page deal.
