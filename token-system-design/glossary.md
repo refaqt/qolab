@@ -9,7 +9,7 @@ Since 2026-12-15 effort is counted in contribution-months and the pool is split 
 | Symbol | Meaning | Not |
 | --- | --- | --- |
 | `μ` (contribution-months) | `months × φ`, accepted per quarter; a one-off task gets an agreed size in months. The one input per person. | Hours; a size derived from euros |
-| `φ` (part-time factor) | 1.0 / 0.75 / 0.5 / 0.25 / 0.1, declared per quarter, accepted by a circle without the contributor. | A precise hour count |
+| `φ` (part-time factor) | 0.1 to 1.0 in steps of 0.1, declared per quarter, accepted by a circle without the contributor. | A precise hour count |
 | monthly band | A rate-card line per full-time month, frozen at join / accept. | A live market rate |
 | hours | **Retired 2026-12-15** as the input. Was the one input per accepted item. | |
 | `c` | **Retired 2026-12-15.** Was contribution points, `c = hours × 100`. The governance leg now uses contribution-months. | A wage |

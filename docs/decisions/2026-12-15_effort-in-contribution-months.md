@@ -4,6 +4,7 @@
 - **Status:** Accepted (design). Tax characterisation remains a DVB hypothesis.
 - **Amends:** the ledger of the [option-2 spec](../../token-system-design/paths/option-2-contingent-fee/README.md) §1 (hours → contribution-months); the governance entitlement on the [governance leg](../../token-system-design/paths/governance-voting/README.md) §2 (`c` → contribution-months, same shares for the same work).
 - **Retires:** contribution points `c = hours × 100`. They existed only to mint `p`, and `p` is retired by [ADR 2026-12-15 √ split](2026-12-15_split-by-square-root-of-remaining-ceiling.md).
+- **Amended 2026-12-26:** the part-time factor goes in steps of 0.1, from 0.1 to 1.0. The factors 0.25 and 0.75 no longer exist ([ADR](2026-12-26_container-design-is-the-live-path.md)).
 - **Does not change:** the one-row cap, the opening `r`, the lid `k`, the pool `P_t`, default-in and forfeiture, exit and death defaults.
 
 ## Context
