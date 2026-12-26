@@ -65,7 +65,7 @@ Planned, *to be defined*:
 
 ## 7. Accepting contribution-months
 
-Since 2026-12-15 effort is counted in contribution-months: months × a part-time factor (1.0 / 0.75 / 0.5 / 0.25 / 0.1), declared per quarter; a one-off task gets a size in months when it is accepted ([ADR](decisions/2026-12-15_effort-in-contribution-months.md)). Accepted contribution-months feed both the option-2 ceiling (and with it each person's share of the pool) and the governance share entitlement `N_i`. Rules:
+Since 2026-12-15 effort is counted in contribution-months: months × a part-time factor (0.1 to 1.0 in steps of 0.1), declared per quarter; a one-off task gets a size in months when it is accepted ([ADR](decisions/2026-12-15_effort-in-contribution-months.md)). Accepted contribution-months feed both the option-2 ceiling (and with it each person's share of the pool) and the governance share entitlement `N_i`. Rules:
 
 - Nobody accepts their own part-time factor or task size.
 - Every contribution is a pull request with the size asked for. **Proposed 2026-12-15:** one reviewer, drawn at random from the circle members closest to the work, approves, changes or rejects it; never the contributor, and never someone the contributor reviewed that month. Every month, pairs of members' summaries are compared at random by a third member; a flagged request goes back to its circle, which decides by consent. Both steps judge the size of the effort, not the value of the result ([ADR](decisions/2026-12-15_random-reviewer-and-monthly-pairwise-check.md)). Until the general circle has tested this: a circle that does not include the contributor accepts them by consent, against a role or an accepted task.

@@ -25,7 +25,7 @@ Decision: [ADR 2026-09-15 votes off the reward (Proposed)](../../../docs/decisio
 
 ### 1.1 Contribution register and decay
 
-`c_i(n)` is the contribution of member `i` accepted in year `n`, in **contribution-months** (`μ = months × φ`, part-time factor `φ` ∈ {1.0, 0.75, 0.5, 0.25, 0.1}; [ADR 2026-12-15](../../../docs/decisions/2026-12-15_effort-in-contribution-months.md)). The same accepted contribution-months feed the option-2 ceiling. Only months accepted against a role or a task count. Because `φ ≤ 1`, a year counts for at most 12 contribution-months; this replaces the old ceiling of 1,800 hours.
+`c_i(n)` is the contribution of member `i` accepted in year `n`, in **contribution-months** (`μ = months × φ`, part-time factor `φ` from 0.1 to 1.0 in steps of 0.1; [ADR 2026-12-15](../../../docs/decisions/2026-12-15_effort-in-contribution-months.md)). The same accepted contribution-months feed the option-2 ceiling. Only months accepted against a role or a task count. Because `φ ≤ 1`, a year counts for at most 12 contribution-months; this replaces the old ceiling of 1,800 hours.
 
 ```
 V_i(n+1) = (1 − δ) · V_i(n) + c_i(n)        δ = 0.25 at the start (GA parameter)

@@ -7,6 +7,7 @@ SPDX-License-Identifier: LicenseRef-Proprietary
 
 - **Date:** 2026-12-17
 - **Amended the same day:** the founder changed decision 3 from "half oldest, half newest" to **newest first only**, and confirmed that a container sold before it is full is closed.
+- **Amended 2026-12-26:** one full-time month gives 10 containers of €1,000, not 100 of €100, and this variant is now the live path ([ADR](2026-12-26_container-design-is-the-live-path.md)).
 - **Status:** Accepted (design), at the founder's request, for the [container variant](../../token-system-design/paths/pool-price-token/containers-variant.md) of the pool-price token only. The path is still an analysis, not adopted, and the live [option 2](../../token-system-design/paths/option-2-contingent-fee/README.md) is unchanged.
 - **Builds on:** [ADR 2026-12-17 revenue share by contract](2026-12-17_pool-fed-by-revenue-share-by-contract.md); [ADR 2026-12-16 price allowed](2026-12-16_member-transfer-and-price-allowed-when-needed.md).
 - **Amends, for this variant only:** two binding constraints on the [path map](../../token-system-design/README.md#binding-constraints-all-paths): "no document states euros per contribution-month" and "do not publish 10×"; and the reading of forbidden feature 4 (no fixed euro value), because a token is €1. It relaxes, for this variant, the prevention rule of [mistake 2026-09-14 multiple on the effort base](../mistakes/2026-09-14_10x-on-the-effort-base.md). Feature 7 (no return language in public material) is **not** amended.
