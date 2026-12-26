@@ -51,3 +51,4 @@ Chronological record of work. Entries: `YYYY-MM-DD_topic.md`. Every entry needs 
 | 2026-12-16 | [Pool-price token: can the rising price be booked as a debt, so the pool is not profit?](2026-12-16_pool-debt-booking-review.md) | pool-price token / option-2 | finance, business-dev | 0 |
 | 2026-12-17 | [Pool-price token: containers instead of one price per token](2026-12-17_pool-token-containers.md) | pool-price token | finance, business-dev | 0 |
 | 2026-12-17 | [Steward ownership, large multiples and a stock listing: how others solved it](2026-12-17_steward-ownership-large-multiples-and-listing.md) | capped participating bond / cash shares / cross-cutting | finance, business-dev | 0 |
+| 2026-12-26 | [The container design is chosen as the live path](2026-12-26_container-design-chosen.md) | pool-price token (containers) | finance, business-dev | 0 |

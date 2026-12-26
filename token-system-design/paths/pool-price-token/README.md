@@ -5,6 +5,8 @@ SPDX-License-Identifier: LicenseRef-Proprietary
 
 # Pool-price token — redeem at money in the pool ÷ tokens (analysis)
 
+**Update 2026-12-26:** the [container variant](containers-variant.md) of this path is now the live path ([ADR](../../../docs/decisions/2026-12-26_container-design-is-the-live-path.md)). The version on this page, with one price per token, is not.
+
 **Status: open (analysis, 2026-12-16).** A founder sketch, analysed once. It is design input for an accountant and counsel, not a ruling and not advice. It uses [ADR 2026-12-16](../../../docs/decisions/2026-12-16_member-transfer-and-price-allowed-when-needed.md) (a price per unit, and redemption from a funded pool). It does **not** need transfer between members (§8). It is not adopted: the live path is still [option 2](../option-2-contingent-fee/README.md).
 
 **Prevention rules applied:** [unit price on a growing pool](../../../docs/mistakes/2026-09-03_unit-price-on-growing-pool.md) (relaxed by the ADR; its risks are measured in §5); [multiple on the effort base](../../../docs/mistakes/2026-09-14_10x-on-the-effort-base.md) (the €100 reference and the 20× cap publish exactly that comparable, §9); [a second instrument publishing the comparable](../../../docs/mistakes/2026-09-14_second-instrument-publishes-the-comparable.md) (§9); [art. 53, 10° for the excess test](../../../docs/mistakes/2026-09-14_wrong-article-for-excess-test.md).
