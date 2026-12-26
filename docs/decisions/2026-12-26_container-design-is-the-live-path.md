@@ -29,7 +29,7 @@ Refaqt also starts to sell engineering work to machine builders. That income mus
 
 Growth and lid change in the same proportion (confirmed by the founder). A container grows by €100 a month while it is not full, up to €10,000. The containers of one month keep the same maximum as before: €100,000.
 5. **Work is counted in steps of 0.1 month.** The part-time factor is 0.1, 0.2, 0.3 and so on, up to 1.0. One step gives one container, so there are only whole containers.
-6. **Cash and containers share the €10,000 of a full-time month.** Each step of 0.1 month is worth €1,000 at the start: either €1,000 in cash or one container, never both.
+6. **Cash and containers share the €10,000 of a full-time month.** Each step of 0.1 month gives either €1,000 in cash or one container with room for €1,000, never both. An empty container is not a debt.
 7. **Refaqt pays cash only when it has the liquidity** (enough free money in the bank). If not, the whole month is paid in containers.
 
 ## Consequences
@@ -49,7 +49,7 @@ Growth and lid change in the same proportion (confirmed by the founder). A conta
 
 ## Open
 
-- **How the cash part is set.** Proposal: Refaqt announces the split before each quarter, with the same percentage for everyone. Agreed cash is then owed. Without an announcement, the quarter is paid in containers. If Refaqt could choose after the work, or per person, contributors could not trust the deal.
+- **How the cash part is set.** Proposal: Refaqt announces the split before each quarter, with the same percentage for everyone. Agreed cash is then owed. The steps of one contributor in a quarter are added up, and the cash is rounded down to whole steps. Without an announcement, the quarter is paid in containers. If Refaqt could choose after the work, or per person, contributors could not trust the deal.
 - **What "liquidity" means,** for example a fixed number of months of running costs that must stay in the bank.
 - **A lawyer must check** if work paid only in containers is allowed, also for work that looks like employment.
 - What happens to empty containers when someone stops, dies or is excluded.
